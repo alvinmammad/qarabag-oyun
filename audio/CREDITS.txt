@@ -1,0 +1,10 @@
+Qarabağ: Müasir Cəbhə — səslər və musiqi
+
+Bütün səs effektləri (atəş, partlayış, dron, mühərrik, radio cavabları, xəbərdarlıqlar)
+oyunun öz kodu ilə brauzerdə sintez olunur: src/audio/sfx.ts, src/audio/dsp.ts.
+
+Fon musiqisi (music.ogg, music.mp3) oyunun öz kodu ilə oflayn yaradılıb: tools/make-music.ts
+(vite-node tools/make-music.ts music.wav, sonra ffmpeg ilə Opus və MP3-ə çevrilir).
+
+Kənar səs faylı, nümunə (sample) və ya başqasının musiqisi istifadə olunmayıb,
+ona görə lisenziya tələbi yoxdur.

@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Qarabağ: Müasir Cəbhə</title>
   <meta name="claude:search" content="Brauzerdə oynanan 3D real vaxt strategiya oyunu (RTS). Oyunçu bir tərəfi seçir, baza qurur, resurs toplayır, piyada, tank, artilleriya, PUA və hava hücumundan müdafiə bölmələri istehsal edir və AI rəqibin qərargahını məhv etməyə çalışır. Dağlı, çaylı, meşəli və yollu xəritə, döyüş dumanı və mini xəritə var. Real time strategy, RTS, strategiya oyunu." />
-  <script type="module" crossorigin src="./assets/index-B2lqdAQs.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CsnzMGIc.css">
+  <script type="module" crossorigin src="./assets/index-D8CnNZmW.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BGbyOtgM.css">
 </head>
 <body>
   <div id="menu" class="overlay menu">
@@ -28,7 +28,10 @@
         </label>
         <span class="mapname" data-t="menu.map"></span>
       </div>
-      <button id="btn-start" class="big" data-t="menu.start"></button>
+      <div class="menu-buttons">
+        <button id="btn-continue" class="big alt hidden"><span data-t="menu.continue"></span><small id="continue-info"></small></button>
+        <button id="btn-start" class="big" data-t="menu.start"></button>
+      </div>
       <p class="note" data-t="menu.note"></p>
       <p class="note dim" data-t="menu.placeholders"></p>
     </div>
@@ -41,9 +44,18 @@
       <div id="resbar"></div>
       <div class="topright">
         <span id="clock">0:00</span>
+        <span id="savemark" class="hidden" data-t="ui.saved"></span>
         <span id="speed"></span>
         <button id="btn-pause" title="P">❚❚</button>
+        <button id="btn-sound" title="M">🔊</button>
         <button id="btn-help" title="F1">?</button>
+      </div>
+      <div id="soundpanel" class="hidden">
+        <label class="row"><input type="checkbox" id="snd-mute" /> <span data-t="ui.sound_mute"></span> <span class="dim">(M)</span></label>
+        <label><span data-t="ui.sound_master"></span><input type="range" id="snd-master" min="0" max="100" /></label>
+        <label><span data-t="ui.sound_sfx"></span><input type="range" id="snd-sfx" min="0" max="100" /></label>
+        <label><span data-t="ui.sound_music"></span><input type="range" id="snd-music" min="0" max="100" /></label>
+        <div class="dim small" data-t="ui.sound_note"></div>
       </div>
     </div>
     <div id="messages"></div>
