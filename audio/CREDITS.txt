@@ -6,5 +6,10 @@ oyunun öz kodu ilə brauzerdə sintez olunur: src/audio/sfx.ts, src/audio/dsp.t
 Fon musiqisi (music.ogg, music.mp3) oyunun öz kodu ilə oflayn yaradılıb: tools/make-music.ts
 (vite-node tools/make-music.ts music.wav, sonra ffmpeg ilə Opus və MP3-ə çevrilir).
 
-Kənar səs faylı, nümunə (sample) və ya başqasının musiqisi istifadə olunmayıb,
+Telsiz danışıqları (radio.ogg, radio.mp3) azərbaycanca mətndən oflayn sintez olunub:
+eSpeak NG nitq sintezatoru (azərbaycan dili, https://github.com/espeak-ng/espeak-ng), sonra
+radio effekti (zolaq filtri, təhrif, xışıltı) oyunun öz skripti ilə: tools/make-radio.py.
+Mətnlər data/radio.json-dadır. Sintez edilmiş səs çıxışı oyunun öz məhsuludur.
+
+Bundan başqa kənar səs faylı, nümunə (sample) və ya başqasının musiqisi istifadə olunmayıb,
 ona görə lisenziya tələbi yoxdur.
