@@ -6,10 +6,16 @@ oyunun öz kodu ilə brauzerdə sintez olunur: src/audio/sfx.ts, src/audio/dsp.t
 Fon musiqisi (music.ogg, music.mp3) oyunun öz kodu ilə oflayn yaradılıb: tools/make-music.ts
 (vite-node tools/make-music.ts music.wav, sonra ffmpeg ilə Opus və MP3-ə çevrilir).
 
-Telsiz danışıqları (radio.ogg, radio.mp3) azərbaycanca mətndən oflayn sintez olunub:
-eSpeak NG nitq sintezatoru (azərbaycan dili, https://github.com/espeak-ng/espeak-ng), sonra
-radio effekti (zolaq filtri, təhrif, xışıltı) oyunun öz skripti ilə: tools/make-radio.py.
-Mətnlər data/radio.json-dadır. Sintez edilmiş səs çıxışı oyunun öz məhsuludur.
+Telsiz danışıqları (radio.ogg, radio.mp3) azərbaycanca mətndən oflayn sintez olunub: tools/make-radio.py.
+Mətnlər data/radio.json-dadır. Sonra radio effekti (zolaq filtri, təhrif, xışıltı) oyunun öz skripti ilə əlavə olunub.
+  - Nitq modeli: OmniVoice-az, https://huggingface.co/LocalDoc/omnivoice-azerbaijani (LocalDoc),
+    k2-fsa/OmniVoice əsasında, lisenziya CC BY-NC 4.0 (qeyri-kommersiya).
+  - Səslər bu kliplərdən klonlanıb: OmniVoice-az Space-in nümunələri assets/ref1.wav, ref2.wav, ref3.wav
+    (https://huggingface.co/spaces/hugging-apps/omnivoice-azerbaijani), mənbə: LocalDoc/azerbaijani_asr
+    datası, https://huggingface.co/datasets/LocalDoc/azerbaijani_asr, lisenziya CC BY 4.0
+    (https://creativecommons.org/licenses/by/4.0/). Dəyişiklik: a və b səsləri üçün ref3 və ref2 sürətləndirilib (×1.25)
+    və tonu qaldırılıb (+2.5 yarımton); c (qərargah) ref1-dən olduğu kimi. Kliplərin özü oyuna daxil edilmir,
+    yalnız səs tembri götürülüb.
 
 Silah atəşi (weapons.ogg, weapons.mp3, v0.15.0-dan): real qeydlərdən oyunun öz skripti ilə
 hazırlanıb (kəsilib, seriyalara bölünüb, səviyyəsi və tembri dəyişdirilib, uzaq variantlar və əks-səda
