@@ -21,45 +21,51 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Qarabağ: Müasir Cəbhə</title>
   <meta name="claude:search" content="Brauzerdə oynanan 3D real vaxt strategiya oyunu (RTS). Oyunçu bir tərəfi seçir, baza qurur, resurs toplayır, piyada, tank, artilleriya, PUA və hava hücumundan müdafiə bölmələri istehsal edir və AI rəqibin qərargahını məhv etməyə çalışır. Dağlı, çaylı, meşəli və yollu xəritə, döyüş dumanı və mini xəritə var. Real time strategy, RTS, strategiya oyunu." />
-  <script type="module" crossorigin src="./assets/index-orHBzqtC.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-3nrMgotY.css">
+  <script type="module" crossorigin src="./assets/index-BJ-hxwc4.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B1FKM3qU.css">
 </head>
 <body>
   <div id="menu" class="overlay menu">
-    <div class="menu-box">
-      <h1 data-t="game.title"></h1>
-      <div class="subtitle" data-t="game.subtitle"></div>
-      <h3 data-t="menu.choose_faction"></h3>
-      <div class="fcards">
-        <div class="fcard on" data-f="az"><div class="flag az"></div><div class="fname" data-t="faction.az"></div><div class="ftrait" data-t="faction.az.trait"></div></div>
-        <div class="fcard" data-f="am"><div class="flag am"></div><div class="fname" data-t="faction.am"></div><div class="ftrait" data-t="faction.am.trait"></div></div>
+    <div class="menu-layout">
+      <div class="campaign-pane">
+        <div class="campaign-head"><h2 data-t="campaign.title"></h2><span class="dim" data-t="campaign.hint"></span></div>
+        <div id="campaign"></div>
       </div>
-      <div class="menu-row">
-        <label><span data-t="menu.difficulty"></span>
-          <select id="diff">
-            <option value="beginner" data-t="diff.beginner"></option>
-            <option value="easy" data-t="diff.easy"></option>
-            <option value="normal" selected data-t="diff.normal"></option>
-            <option value="hard" data-t="diff.hard"></option>
-          </select>
-        </label>
-        <span class="mapname" data-t="menu.map"></span>
+      <div class="menu-box">
+        <h1 data-t="game.title"></h1>
+        <div class="subtitle" data-t="game.subtitle"></div>
+        <div id="sector-card" class="sector-card">
+          <div class="sc-name" id="sc-name"></div>
+          <div class="sc-zone" id="sc-zone"></div>
+          <div class="sc-note" id="sc-note"></div>
+          <button id="btn-sector" class="big sector"><span data-t="menu.sector"></span><small id="sc-btn-note" data-t="menu.sector_note"></small></button>
+        </div>
+        <h3 data-t="menu.choose_faction"></h3>
+        <div class="fcards">
+          <div class="fcard on" data-f="az"><div class="flag az"></div><div class="fname" data-t="faction.az"></div><div class="ftrait" data-t="faction.az.trait"></div></div>
+          <div class="fcard" data-f="am"><div class="flag am"></div><div class="fname" data-t="faction.am"></div><div class="ftrait" data-t="faction.am.trait"></div></div>
+        </div>
+        <div class="menu-row">
+          <label><span data-t="menu.difficulty"></span>
+            <select id="diff">
+              <option value="beginner" data-t="diff.beginner"></option>
+              <option value="easy" data-t="diff.easy"></option>
+              <option value="normal" selected data-t="diff.normal"></option>
+              <option value="hard" data-t="diff.hard"></option>
+            </select>
+          </label>
+          <label class="check"><input type="checkbox" id="opt-hints" checked /> <span data-t="menu.hints"></span></label>
+        </div>
+        <div class="menu-row small"><span class="dim" data-t="menu.diff_note"></span></div>
+        <div class="menu-buttons">
+          <button id="btn-continue" class="big alt hidden"><span data-t="menu.continue"></span><small id="continue-info"></small></button>
+          <button id="btn-start" class="big quick bigmap"><span data-t="menu.start"></span><small data-t="menu.start_note"></small></button>
+          <button id="btn-quick" class="big quick"><span data-t="menu.quick"></span><small data-t="menu.quick_note"></small></button>
+          <button id="btn-tutorial" class="big alt"><span data-t="menu.tutorial"></span><small data-t="menu.tutorial_note"></small></button>
+        </div>
+        <p class="note" data-t="menu.note"></p>
+        <p class="note dim" data-t="menu.placeholders"></p>
       </div>
-      <div class="menu-row small">
-        <label class="check"><input type="checkbox" id="opt-hints" checked /> <span data-t="menu.hints"></span></label>
-        <span class="dim" data-t="menu.diff_note"></span>
-      </div>
-      <div class="menu-buttons">
-        <button id="btn-continue" class="big alt hidden"><span data-t="menu.continue"></span><small id="continue-info"></small></button>
-        <button id="btn-sector" class="big sector"><span data-t="menu.sector"></span><small data-t="menu.sector_note"></small></button>
-        <button id="btn-start" class="big quick bigmap"><span data-t="menu.start"></span><small data-t="menu.start_note"></small></button>
-        <button id="btn-quick" class="big quick"><span data-t="menu.quick"></span><small data-t="menu.quick_note"></small></button>
-      </div>
-      <div class="tutorial-row">
-        <button id="btn-tutorial" class="big alt"><span data-t="menu.tutorial"></span><small data-t="menu.tutorial_note"></small></button>
-      </div>
-      <p class="note" data-t="menu.note"></p>
-      <p class="note dim" data-t="menu.placeholders"></p>
     </div>
   </div>
 
