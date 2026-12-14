@@ -39,3 +39,30 @@ Licensed (purchased) libraries, used under the owner's licence, shipped only as 
 - Distant rocket launch (used as RPG/Grad launch layer)
 - M10 tank destroyer idle with revs (armoured vehicle engine)
 - ZiL-131 military truck (departing, driving, idle) and M35 2.5-ton truck pass-by with rattle
+
+Əlavə Pixabay səsləri (v0.18.0-dan), Pixabay Content License, emal olunmuş halda weapons.ogg/mp3 içində:
+  - RPG launch — sovetsky_rastov72, Pixabay #267739
+  - RPG launch — bombinsound, Pixabay #307512
+  - Grad / MLRS salvo — bombinsound, Pixabay #306441
+  - Grad / MLRS salvo — freesound_community, Pixabay #34311
+  - artillery firing — freesound_community, Pixabay #33757
+  - explosion — freesound_community, Pixabay #91872
+  - distant explosion — freesound_community, Pixabay #39685
+  - distant explosion — freesound_community, Pixabay #90743
+  - distant explosion — freesound_community, Pixabay #25317
+  - mortar — freesound_community, Pixabay #96223
+  - incoming rocket whistle — freesound_community, Pixabay #86033
+  - mortar — tommylynn, Pixabay #371037
+  - tank engine — freesound_community, Pixabay #88503
+  - tank tracks — u_3rdmeaw7un, Pixabay #197409
+  - tank engine — dennish18, Pixabay #143104
+  - tank tracks — freesound_community, Pixabay #91010
+  - vehicle idle — freesound_community, Pixabay #33760
+  - truck — freesound_community, Pixabay #64992
+  - truck — freesound_community, Pixabay #14418
+  - bullet flyby — matthiasw1, Pixabay #356710
+  - bullet flyby — freesound_community, Pixabay #39879
+  - bullet flyby — freesound_community, Pixabay #41134
+  - bullet flyby — daravisuals, Pixabay #495424
+  - quadcopter drone — klemenflerin, Pixabay #397287
+  - kamikaze drone attack — ya_dmutro, Pixabay #439286
