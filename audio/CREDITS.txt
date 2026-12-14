@@ -34,3 +34,8 @@ Licensed (purchased) libraries, used under the owner's licence, shipped only as 
 - WARFARE WEAPON MACHINE GUN AUTOMATIC 7 (4 takes)
 - Pole Position Production, The Warfare 2 library: cannon firing, open field close; forest close and distant (RSM191, BP4025)
 - Autocannon Salve 1 (short, long, double heavy artillery shot)
+- AKM / AK-47 recordings (single shots, bursts, distant, stone hall, lock-load handling), several purchased libraries
+- Explosions: moderately distant dynamite and military shell/mortar blasts; RPG explosion
+- Distant rocket launch (used as RPG/Grad launch layer)
+- M10 tank destroyer idle with revs (armoured vehicle engine)
+- ZiL-131 military truck (departing, driving, idle) and M35 2.5-ton truck pass-by with rattle
