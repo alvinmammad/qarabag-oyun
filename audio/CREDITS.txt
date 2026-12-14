@@ -11,5 +11,19 @@ eSpeak NG nitq sintezatoru (azərbaycan dili, https://github.com/espeak-ng/espea
 radio effekti (zolaq filtri, təhrif, xışıltı) oyunun öz skripti ilə: tools/make-radio.py.
 Mətnlər data/radio.json-dadır. Sintez edilmiş səs çıxışı oyunun öz məhsuludur.
 
-Bundan başqa kənar səs faylı, nümunə (sample) və ya başqasının musiqisi istifadə olunmayıb,
-ona görə lisenziya tələbi yoxdur.
+Silah atəşi (weapons.ogg, weapons.mp3, v0.15.0-dan): real qeydlərdən oyunun öz skripti ilə
+hazırlanıb (kəsilib, seriyalara bölünüb, səviyyəsi və tembri dəyişdirilib, uzaq variantlar və əks-səda
+əlavə olunub): tools/make-weapons.py. Mənbələr Pixabay saytındandır, Pixabay Content License
+(https://pixabay.com/service/license-summary/): pulsuz, kommersiya məqsədli istifadəyə icazə var,
+müəllif göstərmək tələb olunmur (minnətdarlıqla göstəririk). Ayrıca səs faylı kimi satıla bilməz.
+  - "AKM gunshot" — ahsbt, Pixabay #368240
+  - "Machin gun AK47 sound effect" — beetpro, Pixabay #11004
+  - "Gun fire" — foisal72, Pixabay #346766
+  - "Machine gun SFX" — Dragon Studio, Pixabay #631486
+  - "Clean machine gun burst" — freesound_community, Pixabay #98224
+  - "Machine gun burst" — freesound_community, Pixabay #43670
+  - "Sound effect machine gun" — scottishperson, Pixabay #333524
+  - "PKM sound effect" — sovetsky_rastov72, Pixabay #243959
+  - "Cannon fire" — lordsonny, Pixabay #161072 (tank topu; 30 mm topun səsi də bundan qurulub)
+
+Bundan başqa kənar səs faylı, nümunə (sample) və ya başqasının musiqisi istifadə olunmayıb.
