@@ -1,0 +1,443 @@
+[
+  {
+    "model": "tank",
+    "title": "Low Poly T-72 Tank - Game Ready",
+    "author": "Mr. The Rich (https://sketchfab.com/MrTheRich)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/low-poly-t-72-tank-game-ready-8c9d0d6640a244e39082cd9fdf565cef"
+  },
+  {
+    "model": "ifv",
+    "title": "Low-Poly BMP-2M",
+    "author": "tzakh13 (https://sketchfab.com/tzakh13)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/low-poly-bmp-2m-9dd58770c14845eb912f41360c634b88"
+  },
+  {
+    "model": "truck",
+    "title": "URAL-4320 (LOW POLY)",
+    "author": "lm9241221 (https://sketchfab.com/lm9241221)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/ural-4320-low-poly-1bbcef68f4fa4ab6889cd28e9914821e"
+  },
+  {
+    "model": "grad",
+    "title": "BM-21 GRAD (LOW POLY)",
+    "author": "lm9241221 (https://sketchfab.com/lm9241221)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/bm-21-grad-low-poly-0a358a81e71140d7b0446c2fb25291cc"
+  },
+  {
+    "model": "buk",
+    "title": "BUK Missile System",
+    "author": "azlan (https://sketchfab.com/azlan)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/buk-missile-system-7663f9fca2ce485da8c0fafcf2d40d10"
+  },
+  {
+    "model": "environment/fir_tree_01",
+    "title": "fir_tree_01",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/fir_tree_01"
+  },
+  {
+    "model": "environment/pine_sapling",
+    "title": "pine_sapling_medium",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/pine_sapling_medium"
+  },
+  {
+    "model": "environment/fir_sapling",
+    "title": "fir_sapling_medium",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/fir_sapling_medium"
+  },
+  {
+    "model": "environment/searsia_burchellii",
+    "title": "searsia_burchellii",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/searsia_burchellii"
+  },
+  {
+    "model": "environment/searsia_lucida",
+    "title": "searsia_lucida",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/searsia_lucida"
+  },
+  {
+    "model": "environment/didelta_spinosa",
+    "title": "didelta_spinosa",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/didelta_spinosa"
+  },
+  {
+    "model": "environment/boulder_01",
+    "title": "boulder_01",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/boulder_01"
+  },
+  {
+    "model": "environment/rock_09",
+    "title": "rock_09",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/rock_09"
+  },
+  {
+    "model": "environment/rock_face_01",
+    "title": "rock_face_01",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/rock_face_01"
+  },
+  {
+    "model": "environment/rock_face_02",
+    "title": "rock_face_02",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/rock_face_02"
+  },
+  {
+    "model": "environment/namaqualand_cliff",
+    "title": "namaqualand_cliff_01",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/namaqualand_cliff_01"
+  },
+  {
+    "model": "environment/coastal_cliff_02",
+    "title": "coastal_cliff_02",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/coastal_cliff_02"
+  },
+  {
+    "model": "environment/concrete_barrier",
+    "title": "concrete_road_barrier",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/concrete_road_barrier"
+  },
+  {
+    "model": "environment/barrel_01",
+    "title": "Barrel_01",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/Barrel_01"
+  },
+  {
+    "model": "environment/barrel_03",
+    "title": "barrel_03",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/barrel_03"
+  },
+  {
+    "model": "environment/ammo_box",
+    "title": "ammo_box",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/ammo_box"
+  },
+  {
+    "model": "environment/wooden_crate",
+    "title": "wooden_military_crate",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/wooden_military_crate"
+  },
+  {
+    "model": "environment/old_crate",
+    "title": "old_military_crate",
+    "author": "Poly Haven (https://polyhaven.com)",
+    "license": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+    "source": "https://polyhaven.com/a/old_military_crate"
+  },
+  {
+    "model": "soldier",
+    "title": "Ch15_nonPBR + 6 animasiya",
+    "author": "Mixamo (Adobe)",
+    "license": "Mixamo / Adobe General Terms of Use (https://www.adobe.com/legal/terms.html)",
+    "source": "https://www.mixamo.com"
+  },
+  {
+    "model": "assault_rifle",
+    "title": "Assault Rifle",
+    "author": "Zsky",
+    "license": "yoxlanılmayıb",
+    "source": "Assault Rifle by Zsky - XGeBGFQxYg.glb"
+  },
+  {
+    "model": "bazooka",
+    "title": "Bazooka",
+    "author": "CreativeTrio",
+    "license": "yoxlanılmayıb",
+    "source": "Bazooka by CreativeTrio - eJNzLpBsEt.glb"
+  },
+  {
+    "model": "buildings/intact/barn_red",
+    "title": "Barn",
+    "author": "Poly by Google",
+    "license": "yoxlanılmayıb (faylda lisenziya məlumatı yoxdur)",
+    "source": "Barn by Poly by Google - 0QTh_KUZRYE.glb"
+  },
+  {
+    "model": "buildings/intact/barn_white",
+    "title": "Barn",
+    "author": "Poly by Google",
+    "license": "yoxlanılmayıb (faylda lisenziya məlumatı yoxdur)",
+    "source": "Barn by Poly by Google - dSsUaUlaxHk.glb"
+  },
+  {
+    "model": "buildings/intact/cabin_porch",
+    "title": "Cabin",
+    "author": "Poly by Google",
+    "license": "yoxlanılmayıb (faylda lisenziya məlumatı yoxdur)",
+    "source": "Cabin by Poly by Google - 1GpgtI-C05M.glb"
+  },
+  {
+    "model": "buildings/intact/cabin",
+    "title": "Cabin",
+    "author": "Poly by Google",
+    "license": "yoxlanılmayıb (faylda lisenziya məlumatı yoxdur)",
+    "source": "Cabin by Poly by Google - dTSrDa0oz0a.glb"
+  },
+  {
+    "model": "buildings/intact/farm_silo",
+    "title": "Farm",
+    "author": "Poly by Google",
+    "license": "yoxlanılmayıb (faylda lisenziya məlumatı yoxdur)",
+    "source": "Farm by Poly by Google - 5GDbUJV2vQb.glb"
+  },
+  {
+    "model": "buildings/intact/farm_long",
+    "title": "Farm",
+    "author": "Poly by Google",
+    "license": "yoxlanılmayıb (faylda lisenziya məlumatı yoxdur)",
+    "source": "Farm by Poly by Google - 8n7KSxtET9J.glb"
+  },
+  {
+    "model": "buildings/intact/farm_house",
+    "title": "Farm house",
+    "author": "Poly by Google",
+    "license": "yoxlanılmayıb (faylda lisenziya məlumatı yoxdur)",
+    "source": "Farm house by Poly by Google - bHyQe5jzdiQ.glb"
+  },
+  {
+    "model": "buildings/intact/house_red_roof",
+    "title": "House",
+    "author": "Poly by Google",
+    "license": "yoxlanılmayıb (faylda lisenziya məlumatı yoxdur)",
+    "source": "House by Poly by Google - 6PGyqELX8M-.glb"
+  },
+  {
+    "model": "buildings/intact/house_two_storey",
+    "title": "House",
+    "author": "Poly by Google",
+    "license": "yoxlanılmayıb (faylda lisenziya məlumatı yoxdur)",
+    "source": "House by Poly by Google - 75V_MLvKMqM.glb"
+  },
+  {
+    "model": "buildings/intact/log_cabin",
+    "title": "Log cabin",
+    "author": "Poly by Google",
+    "license": "yoxlanılmayıb (faylda lisenziya məlumatı yoxdur)",
+    "source": "Log cabin by Poly by Google - f7uccD5iyz0.glb"
+  },
+  {
+    "model": "buildings/intact/brick_house",
+    "title": "Low-poly Brick House",
+    "author": "Vitalii.Sandula (https://sketchfab.com/Vitalii.Sandula)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/low-poly-brick-house-ea82ea891829493aadeea889cd473e89"
+  },
+  {
+    "model": "buildings/intact/rural_brick_house",
+    "title": "Rural Brick House with Barn and Chicken Coop",
+    "author": "Vitalii.Sandula (https://sketchfab.com/Vitalii.Sandula)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/rural-brick-house-with-barn-and-chicken-coop-4708a315b2ff42d08c55c6f5d5ca7c21"
+  },
+  {
+    "model": "buildings/intact/modular_house",
+    "title": "Post Soviet Modular House",
+    "author": "iseeyou (https://sketchfab.com/chasedepo)",
+    "license": "SKETCHFAB Standard (https://sketchfab.com/licenses)",
+    "source": "https://sketchfab.com/3d-models/post-soviet-modular-house-1ba0c837d465495594bfd8410423d62d"
+  },
+  {
+    "model": "buildings/intact/soviet_apartment",
+    "title": "LOW POLY - SOVIET  APARTMENT BUILDING 8K",
+    "author": "Colin.Greenall (https://sketchfab.com/Colin.Greenall)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/low-poly-soviet-apartment-building-8k-05229ac1d1f94e6c8cacaad91110c602"
+  },
+  {
+    "model": "buildings/intact/khrushchevka",
+    "title": "Small Soviet Apartment Building - Khrushchevka",
+    "author": "AnatolApsik (https://sketchfab.com/AnatolApsik)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/small-soviet-apartment-building-khrushchevka-feb9bd78483a4b71a13f3a6327aa0e2b"
+  },
+  {
+    "model": "buildings/ruined/ruined_house_01",
+    "title": "Ruined House 01",
+    "author": "Fomen (https://sketchfab.com/fomenko)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/ruined-house-01-9a6322f1726b41a791ec6870e60996b2"
+  },
+  {
+    "model": "buildings/ruined/ruined_building",
+    "title": "Building",
+    "author": "local.yany (https://sketchfab.com/local.yany)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/building-2ce045bac0864d439c9466b418ade6ac"
+  },
+  {
+    "model": "buildings/ruined/ruined_church",
+    "title": "Church",
+    "author": "local.yany (https://sketchfab.com/local.yany)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/church-20595bb2a0ab4572bbe398514d55a39e"
+  },
+  {
+    "model": "buildings/ruined/ruined_town_house",
+    "title": "Town House",
+    "author": "local.yany (https://sketchfab.com/local.yany)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/town-house-e72d938df5fb48f8893a26a3e1ce24aa"
+  },
+  {
+    "model": "fortifications/sandbag_barrier",
+    "title": "Military Sandbag Barrier (Free low poly)",
+    "author": "Shorty_Digitan (https://sketchfab.com/Shorty_Digitan)",
+    "license": "SKETCHFAB Standard (https://sketchfab.com/licenses)",
+    "source": "https://sketchfab.com/3d-models/military-sandbag-barrier-free-low-poly-3f4d0ec9510244bab16bbd0916a3495b"
+  },
+  {
+    "model": "fortifications/sandbags_cover",
+    "title": "Sandbags - Defense line",
+    "author": "Evan (https://sketchfab.com/Evanz)",
+    "license": "CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)",
+    "source": "https://sketchfab.com/3d-models/sandbags-defense-line-e1a4c79a1c5e49bc830746be10dbe1c6"
+  },
+  {
+    "model": "fortifications/sandbags_line",
+    "title": "Sandbags - Defense line",
+    "author": "Evan (https://sketchfab.com/Evanz)",
+    "license": "CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)",
+    "source": "https://sketchfab.com/3d-models/sandbags-defense-line-e1a4c79a1c5e49bc830746be10dbe1c6"
+  },
+  {
+    "model": "fortifications/watchtower",
+    "title": "Sandbags - Defense line",
+    "author": "Evan (https://sketchfab.com/Evanz)",
+    "license": "CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)",
+    "source": "https://sketchfab.com/3d-models/sandbags-defense-line-e1a4c79a1c5e49bc830746be10dbe1c6"
+  },
+  {
+    "model": "fortifications/sandbags_wall",
+    "title": "Sandbags Pro",
+    "author": "00amza (https://sketchfab.com/00amza)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/sandbags-pro-3e814da0420b4ccf941e405edb104778"
+  },
+  {
+    "model": "fortifications/sandbag",
+    "title": "Weathered Sandbag - 2048px²",
+    "author": "Mark Peters (https://sketchfab.com/mark-peters)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/weathered-sandbag-2048px2-aff19e0501834ccaaf2c178a0f23751e"
+  },
+  {
+    "model": "fortifications/war_props",
+    "title": "War Props",
+    "author": "DittyDos (https://sketchfab.com/DittyDos)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/war-props-8f391888328844c59460d2829b37e548"
+  },
+  {
+    "model": "vehicles/bayraktar_tb2",
+    "title": "Turkish Drone -- Bayraktar",
+    "author": "AliNagi (https://sketchfab.com/AliNagi)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/turkish-drone-bayraktar-9e313e94d5584d73a92835a9979744c6"
+  },
+  {
+    "model": "vehicles/harop_uav",
+    "title": "Harop UAV",
+    "author": "Chenzoss (https://sketchfab.com/Chenzoss)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/harop-uav-55343ed2d22f486a8f8281712b5710f0"
+  },
+  {
+    "model": "vehicles/btr_82a",
+    "title": "BTR-82A",
+    "author": "42manako (https://sketchfab.com/42manako)",
+    "license": "CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)",
+    "source": "https://sketchfab.com/3d-models/btr-82a-5c10df6da4154042a481fe89fd688fdb"
+  },
+  {
+    "model": "vehicles/brdm_2",
+    "title": "BRDM-2 Scout Car – Russian Army (WARNO mod)",
+    "author": "rran81 (https://sketchfab.com/rran81)",
+    "license": "SKETCHFAB Standard (https://sketchfab.com/licenses)",
+    "source": "https://sketchfab.com/3d-models/brdm-2-scout-car-russian-army-warno-mod-2b2041ea7d4741bbb685b1cfc1cbfad2"
+  },
+  {
+    "model": "vehicles/kamaz",
+    "title": "Kamaz 5330",
+    "author": "Brout (https://sketchfab.com/davidbroutian)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/kamaz-5330-e86a62f4b8c84e03b2c6e32c51474bc7"
+  },
+  {
+    "model": "buildings/intact/village_house_1",
+    "title": "Soviet Villiage",
+    "author": "novusod (https://sketchfab.com/novusod)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/soviet-villiage-39b1d612a92e478c9197c33a7f232312"
+  },
+  {
+    "model": "buildings/intact/village_house_2",
+    "title": "Soviet Villiage",
+    "author": "novusod (https://sketchfab.com/novusod)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/soviet-villiage-39b1d612a92e478c9197c33a7f232312"
+  },
+  {
+    "model": "buildings/intact/village_house_3",
+    "title": "Soviet Villiage",
+    "author": "novusod (https://sketchfab.com/novusod)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/soviet-villiage-39b1d612a92e478c9197c33a7f232312"
+  },
+  {
+    "model": "buildings/intact/village_house_4",
+    "title": "Soviet Villiage",
+    "author": "novusod (https://sketchfab.com/novusod)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/soviet-villiage-39b1d612a92e478c9197c33a7f232312"
+  },
+  {
+    "model": "buildings/intact/village_house_5",
+    "title": "Soviet Villiage",
+    "author": "novusod (https://sketchfab.com/novusod)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/soviet-villiage-39b1d612a92e478c9197c33a7f232312"
+  },
+  {
+    "model": "buildings/intact/village_house_6",
+    "title": "Soviet Villiage",
+    "author": "novusod (https://sketchfab.com/novusod)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/soviet-villiage-39b1d612a92e478c9197c33a7f232312"
+  }
+]
