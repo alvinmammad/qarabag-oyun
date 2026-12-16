@@ -1,0 +1,74 @@
+Qarabağ: Müasir Cəbhə — səslər və musiqi
+
+Bütün səs effektləri (atəş, partlayış, dron, mühərrik, radio cavabları, xəbərdarlıqlar)
+oyunun öz kodu ilə brauzerdə sintez olunur: src/audio/sfx.ts, src/audio/dsp.ts.
+
+Fon musiqisi (music.ogg, music.mp3) oyunun öz kodu ilə oflayn yaradılıb: tools/make-music.ts
+(vite-node tools/make-music.ts music.wav, sonra ffmpeg ilə Opus və MP3-ə çevrilir).
+
+Telsiz danışıqları (radio.ogg, radio.mp3) azərbaycanca mətndən oflayn sintez olunub: tools/make-radio.py.
+Mətnlər data/radio.json-dadır. Sonra radio effekti (zolaq filtri, təhrif, xışıltı) oyunun öz skripti ilə əlavə olunub.
+  - Nitq modeli: OmniVoice-az, https://huggingface.co/LocalDoc/omnivoice-azerbaijani (LocalDoc),
+    k2-fsa/OmniVoice əsasında, lisenziya CC BY-NC 4.0 (qeyri-kommersiya).
+  - Səslər bu kliplərdən klonlanıb: OmniVoice-az Space-in nümunələri assets/ref1.wav, ref2.wav, ref3.wav
+    (https://huggingface.co/spaces/hugging-apps/omnivoice-azerbaijani), mənbə: LocalDoc/azerbaijani_asr
+    datası, https://huggingface.co/datasets/LocalDoc/azerbaijani_asr, lisenziya CC BY 4.0
+    (https://creativecommons.org/licenses/by/4.0/). Dəyişiklik: a və b səsləri üçün ref3 və ref2 sürətləndirilib (×1.25)
+    və tonu qaldırılıb (+2.5 yarımton); c (qərargah) ref1-dən olduğu kimi. Kliplərin özü oyuna daxil edilmir,
+    yalnız səs tembri götürülüb.
+
+Silah atəşi (weapons.ogg, weapons.mp3, v0.15.0-dan): real qeydlərdən oyunun öz skripti ilə
+hazırlanıb (kəsilib, seriyalara bölünüb, səviyyəsi və tembri dəyişdirilib, uzaq variantlar və əks-səda
+əlavə olunub): tools/make-weapons.py. Mənbələr Pixabay saytındandır, Pixabay Content License
+(https://pixabay.com/service/license-summary/): pulsuz, kommersiya məqsədli istifadəyə icazə var,
+müəllif göstərmək tələb olunmur (minnətdarlıqla göstəririk). Ayrıca səs faylı kimi satıla bilməz.
+  - "AKM gunshot" — ahsbt, Pixabay #368240
+  - "Machin gun AK47 sound effect" — beetpro, Pixabay #11004
+  - "Gun fire" — foisal72, Pixabay #346766
+  - "Machine gun SFX" — Dragon Studio, Pixabay #631486
+  - "Clean machine gun burst" — freesound_community, Pixabay #98224
+  - "Machine gun burst" — freesound_community, Pixabay #43670
+  - "Sound effect machine gun" — scottishperson, Pixabay #333524
+  - "PKM sound effect" — sovetsky_rastov72, Pixabay #243959
+  - "Cannon fire" — lordsonny, Pixabay #161072 (tank topu; 30 mm topun səsi də bundan qurulub)
+
+Bundan başqa kənar səs faylı, nümunə (sample) və ya başqasının musiqisi istifadə olunmayıb.
+
+Licensed (purchased) libraries, used under the owner's licence, shipped only as processed game audio inside weapons.ogg/mp3:
+- Sound Effects Bible (SFXBible): Russian PKM machine gun, close perspective (single, double, rapid singles, short and long bursts)
+- Russian PKM machine gun, short and long burst, close perspective
+- WARFARE WEAPON MACHINE GUN AUTOMATIC 7 (4 takes)
+- Pole Position Production, The Warfare 2 library: cannon firing, open field close; forest close and distant (RSM191, BP4025)
+- Autocannon Salve 1 (short, long, double heavy artillery shot)
+- AKM / AK-47 recordings (single shots, bursts, distant, stone hall, lock-load handling), several purchased libraries
+- Explosions: moderately distant dynamite and military shell/mortar blasts; RPG explosion
+- Distant rocket launch (used as RPG/Grad launch layer)
+- M10 tank destroyer idle with revs (armoured vehicle engine)
+- ZiL-131 military truck (departing, driving, idle) and M35 2.5-ton truck pass-by with rattle
+
+Əlavə Pixabay səsləri (v0.18.0-dan), Pixabay Content License, emal olunmuş halda weapons.ogg/mp3 içində:
+  - RPG launch — sovetsky_rastov72, Pixabay #267739
+  - RPG launch — bombinsound, Pixabay #307512
+  - Grad / MLRS salvo — bombinsound, Pixabay #306441
+  - Grad / MLRS salvo — freesound_community, Pixabay #34311
+  - artillery firing — freesound_community, Pixabay #33757
+  - explosion — freesound_community, Pixabay #91872
+  - distant explosion — freesound_community, Pixabay #39685
+  - distant explosion — freesound_community, Pixabay #90743
+  - distant explosion — freesound_community, Pixabay #25317
+  - mortar — freesound_community, Pixabay #96223
+  - incoming rocket whistle — freesound_community, Pixabay #86033
+  - mortar — tommylynn, Pixabay #371037
+  - tank engine — freesound_community, Pixabay #88503
+  - tank tracks — u_3rdmeaw7un, Pixabay #197409
+  - tank engine — dennish18, Pixabay #143104
+  - tank tracks — freesound_community, Pixabay #91010
+  - vehicle idle — freesound_community, Pixabay #33760
+  - truck — freesound_community, Pixabay #64992
+  - truck — freesound_community, Pixabay #14418
+  - bullet flyby — matthiasw1, Pixabay #356710
+  - bullet flyby — freesound_community, Pixabay #39879
+  - bullet flyby — freesound_community, Pixabay #41134
+  - bullet flyby — daravisuals, Pixabay #495424
+  - quadcopter drone — klemenflerin, Pixabay #397287
+  - kamikaze drone attack — ya_dmutro, Pixabay #439286
