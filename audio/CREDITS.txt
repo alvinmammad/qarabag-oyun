@@ -72,3 +72,11 @@ Licensed (purchased) libraries, used under the owner's licence, shipped only as 
   - bullet flyby — daravisuals, Pixabay #495424
   - quadcopter drone — klemenflerin, Pixabay #397287
   - kamikaze drone attack — ya_dmutro, Pixabay #439286
+
+Elvinin 16 dekabrda əlavə etdiyi səslər (faylda lisenziya qeydi yox idi; Elvin yüklədiyi saytın
+oyunda istifadəyə icazə verdiyini dedi). Oyuna yalnız emal olunmuş halda girir:
+  - rikoşet: "Sport Shooting Gun Rifle Bullet Ricochet, Hits Ground Soil And Pings Off" və
+    "... Hits Can Pings Off" (Wizby, HutchSFX; #151093, #151095), "Bullet Ricochet 9" (#249096),
+    "Bullet Ricochet, Fast Metallic Bounce 06" (#299243), "Bullet ricochet 02" (#343322),
+    "Bullet Ricochet" (Ryan Wassil 2020, #441638)
+  - uzaq döyüş fonu: "Firefight Rifles Distant" MS_09, MS_14, XY_10 (#221503, #221508, #221519)
