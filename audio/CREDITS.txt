@@ -80,3 +80,19 @@ oyunda istifadəyə icazə verdiyini dedi). Oyuna yalnız emal olunmuş halda gi
     "Bullet Ricochet, Fast Metallic Bounce 06" (#299243), "Bullet ricochet 02" (#343322),
     "Bullet Ricochet" (Ryan Wassil 2020, #441638)
   - uzaq döyüş fonu: "Firefight Rifles Distant" MS_09, MS_14, XY_10 (#221503, #221508, #221519)
+
+Elvinin 17 dekabrda əlavə etdiyi səslər (v0.55.0; eyni saytdan, Elvin oyunda istifadəyə icazə verildiyini dedi;
+adında müəllif olan Pixabay faylları Pixabay lisenziyası ilə). Oyuna yalnız emal olunmuş halda girir:
+  - dağda, dərədə tək atəş: "Hunting Rifle .243, Silencer / No Silencer, Single Shot, Sound Travels Through Valley,
+    Long Reverb" (HutchSFX; #151099, #151100, #151101)
+  - top atəşi: "Tank Artillery Cannon Shot" 002, 009, close 003, distant explosion 001 (Bluezone BC0271;
+    #535542, #535549, #535553, #535554), "TANK FIRE DETONATION, Big Military Cannon Shoot Explosion" (#404344)
+  - uzaq artilleriya: "War long explosion distant gunfire cannon battle 002" (#155390)
+  - qumbaraatan, tank əleyhinə raket uzaqdan: "Firefight AT" MS_05, XY_01, XY_02, XY_04 (#221445–#221449)
+  - pulemyot seriyası: "EFX EXT Outgoing machine gun burst report 01" (#198960)
+  - güllə torpağa dəyir: "PM BBI Bullet Impact Dirt 2, 4" (#417808, #417810); güllənin keçməsi və rikoşet:
+    "Bullet Fly By, Fast Metallic Swish 03" (#299237), "Bullet Ricochet, Fast Metallic Bounce 07" (#299244)
+  - uzaq döyüş fonu: "Battle" (#322748), "Firefight Rifles Distant" MS_01, XY_05 (#221495, #221514)
+  - explosion with debris — dragon-studio, Pixabay #494320
+  - incoming mortar 4 — freesound_community, Pixabay #104654
+  - two debris break 2 — lordsonny, Pixabay #457507
