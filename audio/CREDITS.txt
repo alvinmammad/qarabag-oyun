@@ -3,8 +3,13 @@ Qarabağ: Müasir Cəbhə — səslər və musiqi
 Bütün səs effektləri (atəş, partlayış, dron, mühərrik, radio cavabları, xəbərdarlıqlar)
 oyunun öz kodu ilə brauzerdə sintez olunur: src/audio/sfx.ts, src/audio/dsp.ts.
 
-Fon musiqisi (music.ogg, music.mp3) oyunun öz kodu ilə oflayn yaradılıb: tools/make-music.ts
-(vite-node tools/make-music.ts music.wav, sonra ffmpeg ilə Opus və MP3-ə çevrilir).
+Musiqi (music/*.ogg, music/*.mp3, v0.70.0-dan): ACE-Step 1.5 modeli ilə yaradılıb
+(https://github.com/ace-step/ACE-Step-1.5, model: ACE-Step/Ace-Step1.5, acestep-v15-turbo + 5Hz LM 1.7B,
+lisenziya MIT). Promptlarda yalnız ümumi üslub təsvirləri var (sənətçi adı, mövcud mahnı yoxdur).
+Generator: tools/music/generate-soundtrack.py (Colab T4, 18.12.2026), seçimi Elvin edib, emal:
+tools/music/master-music.py (səssiz sonun kəsilməsi, dövr nöqtələri, LUFS-a görə səviyyə).
+Hər parçanın toxumu və promptu: tools/music/meta.json və docs/audio/SOUNDTRACK.md.
+Əvvəlki sintez fon musiqisi (tools/make-music.ts) artıq oyuna daxil edilmir.
 
 Telsiz danışıqları (radio.ogg, radio.mp3) azərbaycanca mətndən oflayn sintez olunub: tools/make-radio.py.
 Mətnlər data/radio.json-dadır. Sonra radio effekti (zolaq filtri, təhrif, xışıltı) oyunun öz skripti ilə əlavə olunub.
@@ -33,6 +38,7 @@ müəllif göstərmək tələb olunmur (minnətdarlıqla göstəririk). Ayrıca 
   - "Cannon fire" — lordsonny, Pixabay #161072 (tank topu; 30 mm topun səsi də bundan qurulub)
 
 Bundan başqa kənar səs faylı, nümunə (sample) və ya başqasının musiqisi istifadə olunmayıb.
+(Musiqi süni intellektlə yaradılıb; başqasının musiqisindən nümunə götürülməyib.)
 
 Licensed (purchased) libraries, used under the owner's licence, shipped only as processed game audio inside weapons.ogg/mp3:
 - Sound Effects Bible (SFXBible): Russian PKM machine gun, close perspective (single, double, rapid singles, short and long bursts)
