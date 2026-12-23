@@ -118,3 +118,15 @@ Oyuna yalnız emal olunmuş halda girir, xam fayllar repoda saxlanmır:
     zərbə (slapback), açıqda uzun əks-sədalı atəş (yaxın və uzaq mikrofon), bina içində qısa əks-səda
     (#1225151–#1225192); "Izhmash SVD Dragunov — Reload, Mechanical" (#1224939)
   - tüfəng tək atəşi: "WARFARE WEAPON GUN RIFLE 7" (#52985)
+
+Elvinin 23 dekabrda göndərdiyi dron səsləri (v0.93.0). Oyuna yalnız emal olunmuş halda girir, xam fayllar repoda saxlanmır:
+  - kvadrokopter: SoundKrampf (2021), "Drone - DJI Mini 2 2020" — flying, arriving fast/medium/slow,
+    passing by fast/medium/slow, pulling away fast/medium/slow, outside perspective (#535603–#535605, #535617–#535623;
+    v0.55.0-dakı Bluezone qeydləri ilə eyni saytdan)
+  - drone quadcopter fast fly by — vadim_makes_sound, Pixabay #546575
+  - quadcopter flyby multiple — freesound_community, Pixabay #27451
+  - airplane flyby while landing — freesound_community, Pixabay #18876 (pərvanəli dronun halqası və keçidi)
+  - war planes overhead — freesound_community, Pixabay #33188 (pərvanəli dronun keçidləri)
+  - qısa vızıltı keçidi: freesound.org #854352 (istifadəçi #71257, önizləmə faylı; lisenziya yoxlanmayıb)
+  İstifadə olunmayıb (oyunda helikopter yoxdur, Mi-8/Ka-27 üçün saxlanır): helicopter flyby — blendertimer #8114,
+  chrysalyn #537641, freesound_community #64248, #68121 (Pixabay).
