@@ -593,5 +593,12 @@
     "author": "məlum deyil",
     "license": "yükləndiyi saytın icazəsi (Elvinin sözü ilə)",
     "source": "Elvin 16 dekabrda yüklədiyi saytın oyunlarda istifadəyə icazə verdiyini dedi (faylda lisenziya qeydi yox idi)"
+  },
+  {
+    "model": "weapons/svd",
+    "title": "SVD (SVD_v1.3.zip)",
+    "author": "məlum deyil",
+    "license": "məlum deyil (Elvinin 16 dekabrda göndərdiyi fayl)",
+    "source": "məlum deyil"
   }
 ]

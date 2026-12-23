@@ -102,3 +102,10 @@ adında müəllif olan Pixabay faylları Pixabay lisenziyası ilə). Oyuna yaln�
   - explosion with debris — dragon-studio, Pixabay #494320
   - incoming mortar 4 — freesound_community, Pixabay #104654
   - two debris break 2 — lordsonny, Pixabay #457507
+
+Elvinin 23 dekabrda göndərdiyi SVD səsləri (v0.87.0; alınmış kitabxana, Elvin oyunda istifadəyə icazə verildiyini dedi).
+Oyuna yalnız emal olunmuş halda girir, xam fayllar repoda saxlanmır:
+  - Dramatic Cat (www.dramaticcat.com), "Izhmash SVD Dragunov — Firing single shot": quru yaxın atəş, yerdən qayıdan
+    zərbə (slapback), açıqda uzun əks-sədalı atəş (yaxın və uzaq mikrofon), bina içində qısa əks-səda
+    (#1225151–#1225192); "Izhmash SVD Dragunov — Reload, Mechanical" (#1224939)
+  - tüfəng tək atəşi: "WARFARE WEAPON GUN RIFLE 7" (#52985)
