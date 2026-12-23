@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Qarabağ: Müasir Cəbhə</title>
+  <meta name="claude:search" content="Brauzerdə oynanan 3D real vaxt strategiya oyunu (RTS). Oyunçu bir tərəfi seçir, baza qurur, resurs toplayır, piyada, tank, artilleriya, PUA və hava hücumundan müdafiə bölmələri istehsal edir və AI rəqibin qərargahını məhv etməyə çalışır. Dağlı, çaylı, meşəli və yollu xəritə, döyüş dumanı və mini xəritə var. Real time strategy, RTS, strategiya oyunu." />
+  <script type="module" crossorigin src="./assets/index-BKdMtclb.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-aMI0DXpn.css">
+</head>
+<body class="q-root">
+  <!-- 11. Yükləmə ekranı (MAIN_MENU_DESIGN.md §11) -->
+  <div id="loading" class="q-load hidden">
+    <div class="q-load__art" id="load-art"></div><div class="q-load__shade"></div>
+    <div class="q-load__body">
+      <div><div class="q-label" id="load-kicker" style="color:var(--accent)" data-t="load.kicker"></div><div class="q-h1" id="load-title" data-t="load.title"></div></div>
+      <div class="q-load__tip"><div class="q-label" data-t="load.tip_head"></div><p class="q-body" id="load-tip" style="margin:.4rem 0 0"></p></div>
+      <div class="q-load__bar"><i id="load-bar" style="width:0%"></i></div>
+      <div class="q-load__step"><span id="load-step"></span><span id="load-pct"></span></div>
+    </div>
+  </div>
+
+  <!-- Menyu ekranları (SCREEN_FLOW.md). Bir ekran = bir [data-screen]. -->
+  <div id="menu" class="q-screens" data-on="main">
+    <div class="q-bg"><div class="q-bg__topo"></div><div class="q-bg__shade" id="menu-shade"></div><div class="q-bg__ticks"><span class="tl">40°45′N 45°36′E</span><span class="tr">40°45′N 47°49′E</span><span class="bl">39°03′N 45°36′E</span><span class="br">39°03′N 47°49′E</span></div></div>
+
+    <!-- 1. Əsas menyu -->
+    <section class="q-screen is-on" data-screen="main">
+      <div class="q-main">
+        <div class="q-main__left">
+          <div class="q-logo"><div class="q-label" data-t="mm.kicker"></div><h1 class="l1" data-t="mm.l1"></h1><div class="l2" data-t="mm.l2"></div><div class="rule"></div></div>
+          <nav class="q-main__nav" id="main-nav">
+            <button id="btn-continue" class="q-menu-btn is-primary hidden" data-key="enter"><span class="t" data-t="menu.continue"></span><span class="s" id="continue-info"></span><span class="k">↵</span></button>
+            <button id="btn-campaign" class="q-menu-btn" data-go="campaign" data-key="k"><span class="t" data-t="mm.campaign"></span><span class="s" data-t="mm.campaign_s"></span><span class="k">K</span></button>
+            <button id="btn-skirmish" class="q-menu-btn" data-go="skirmish" data-key="d"><span class="t" data-t="mm.skirmish"></span><span class="s" data-t="mm.skirmish_s"></span><span class="k">D</span></button>
+            <button id="btn-tutorial" class="q-menu-btn" data-key="ö"><span class="t" data-t="menu.tutorial"></span><span class="s" data-t="menu.tutorial_note"></span><span class="k" data-t="mm.key_tut"></span></button>
+            <div class="gap"></div>
+            <button id="btn-ency" class="q-menu-btn" data-go="encyclopedia" data-key="e"><span class="t" data-t="mm.ency"></span><span class="s" id="ency-sub"></span><span class="k">E</span></button>
+            <button id="btn-settings" class="q-menu-btn" data-go="settings" data-key="a"><span class="t" data-t="mm.settings"></span><span class="s" data-t="mm.settings_s"></span><span class="k">A</span></button>
+          </nav>
+          <div class="q-main__meta"><span data-t="mm.version"></span><span data-t="mm.credits"></span></div>
+        </div>
+        <div class="q-main__right" id="main-right">
+          <div class="q-panel q-panel--glass q-brief">
+            <div class="q-panel__head"><span class="q-label" data-t="mm.brief"></span><span class="q-panel__tools"><span class="q-chip q-chip--ok" data-t="mm.ready_chip"></span></span></div>
+            <div class="q-panel__body" id="brief-rows"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Kampaniya seçimi -->
+    <section class="q-screen" data-screen="campaign" data-shade="0.78">
+      <div class="q-screen__inner">
+        <div><div class="q-crumbs"><button class="q-btn q-btn--ghost q-btn--sm" data-back><span data-ico="back"></span><span data-t="nav.back"></span></button><span class="path"><span data-t="nav.main"></span> / <b data-t="camp.title"></b></span></div>
+          <div class="q-screen__title"><h2 class="q-h2" data-t="camp.title"></h2><p class="q-body" data-t="camp.lead"></p></div></div>
+        <div class="q-c44" id="c44">
+          <div class="q-c44__map" id="c44-map"></div>
+          <div class="q-c44__side">
+            <div class="q-c44__card" id="c44-card"></div>
+            <div class="q-c44__other">
+              <div class="q-label" data-t="c44.other"></div>
+              <button class="q-camp q-camp--row" data-go="historical" id="btn-camp-hist">
+                <div class="q-camp__art" id="camp-art-hist"></div>
+                <div class="q-camp__body"><div class="q-label" data-t="camp.hist_k"></div><div class="q-h3" data-t="camp.hist_t"></div><span class="q-chip q-chip--ok"><span id="camp-ready-n"></span>&nbsp;<span data-t="camp.ready_chip"></span></span></div>
+              </button>
+              <button class="q-camp q-camp--row" data-go="alternative" id="btn-camp-alt">
+                <div class="q-camp__art" id="camp-art-alt"></div>
+                <div class="q-camp__body"><div class="q-label" data-t="camp.alt_k"></div><div class="q-h3" data-t="camp.alt_t"></div><span class="q-chip q-chip--info" data-t="camp.scen_chip"></span></div>
+              </button>
+            </div>
+          </div>
+          <div class="q-c44__time" id="c44-time"></div>
+        </div>
+        <div class="q-foot"><span class="hk"><span class="q-kbd">Esc</span><span data-t="nav.esc"></span></span><span class="hk"><span class="q-kbd">←</span><span class="q-kbd">→</span><span data-t="c44.nav"></span></span><span class="hk"><span class="q-kbd">↵</span><span data-t="c44.play"></span></span></div>
+      </div>
+    </section>
+
+    <!-- 4. Tarixi kampaniya: strateji xəritə -->
+    <section class="q-screen" data-screen="historical" data-shade="0.86">
+      <div class="q-screen__inner">
+        <div><div class="q-crumbs"><button class="q-btn q-btn--ghost q-btn--sm" data-back><span data-ico="back"></span><span data-t="nav.back"></span></button><span class="path"><span data-t="camp.title"></span> / <b data-t="hist.title"></b></span></div>
+          <div class="q-screen__title"><h2 class="q-h2" data-t="campaign.title"></h2><p class="q-body" data-t="campaign.hint"></p></div></div>
+        <div class="q-ops">
+          <div class="q-ops__map"><div id="campaign"></div></div>
+          <div class="q-ops__side">
+            <div class="q-panel q-panel--solid" id="sector-card">
+              <div class="q-panel__head"><span class="q-label" data-t="hist.brief"></span><span class="q-panel__tools"><span class="q-chip" id="sc-status"></span></span></div>
+              <div class="q-panel__body">
+                <div class="q-h3" id="sc-name"></div>
+                <div class="q-label" id="sc-zone" style="margin-top:.4rem;color:var(--text-2)"></div>
+                <p class="q-body" id="sc-note" style="margin:.6rem 0 1rem"></p>
+                <button id="btn-sector" class="q-btn q-btn--primary q-btn--lg" style="width:100%"><span data-t="hist.continue"></span><span data-ico="next"></span></button>
+                <p class="q-body" id="sc-btn-note" style="font-size:var(--fs-xs);margin:.5rem 0 0"></p>
+              </div>
+            </div>
+            <div class="q-label" data-t="hist.list"></div>
+            <div class="q-ops__list q-scroll" id="ops-list"></div>
+          </div>
+        </div>
+        <div class="q-foot"><span class="hk"><span class="q-kbd">Esc</span><span data-t="nav.esc"></span></span><span class="hk"><span class="q-kbd">↑</span><span class="q-kbd">↓</span><span data-t="nav.select"></span></span><span class="hk"><span class="q-kbd">↵</span><span data-t="nav.open"></span></span></div>
+      </div>
+    </section>
+
+    <!-- 5. Alternativ ssenarilər -->
+    <section class="q-screen" data-screen="alternative" data-shade="0.8">
+      <div class="q-screen__inner">
+        <div><div class="q-crumbs"><button class="q-btn q-btn--ghost q-btn--sm" data-back><span data-ico="back"></span><span data-t="nav.back"></span></button><span class="path"><span data-t="camp.title"></span> / <b data-t="alt.title"></b></span></div>
+          <div class="q-screen__title"><h2 class="q-h2" data-t="alt.title"></h2><p class="q-body" data-t="alt.lead"></p></div></div>
+        <div class="q-alt" id="alt-list"></div>
+        <div class="q-foot"><span class="hk"><span class="q-kbd">Esc</span><span data-t="nav.esc"></span></span></div>
+      </div>
+    </section>
+
+    <!-- 6. Tərəf seçimi -->
+    <section class="q-screen" data-screen="faction" data-shade="0.8">
+      <div class="q-screen__inner">
+        <div><div class="q-crumbs"><button class="q-btn q-btn--ghost q-btn--sm" data-back><span data-ico="back"></span><span data-t="nav.back"></span></button><span class="path" id="fac-path"><b data-t="fac.title"></b></span></div>
+          <div class="q-screen__title"><h2 class="q-h2" data-t="fac.title"></h2><p class="q-body" data-t="fac.lead"></p></div></div>
+        <div class="q-factions" id="fac-cards"></div>
+        <div class="q-foot"><span class="hk"><span class="q-kbd">Esc</span><span data-t="nav.esc"></span></span><span class="hk"><span class="q-kbd">←</span><span class="q-kbd">→</span><span data-t="nav.select"></span></span><span class="sp"></span><button class="q-btn q-btn--primary q-btn--lg" id="btn-fac-next"><span id="fac-next-t" data-t="fac.next"></span><span data-ico="next"></span></button></div>
+      </div>
+    </section>
+
+    <!-- 7. Döyüş hazırlığı -->
+    <section class="q-screen" data-screen="skirmish" data-shade="0.82">
+      <div class="q-screen__inner">
+        <div><div class="q-crumbs"><button class="q-btn q-btn--ghost q-btn--sm" data-back><span data-ico="back"></span><span data-t="nav.back"></span></button><span class="path"><span data-t="nav.main"></span> / <b data-t="mm.skirmish"></b></span></div>
+          <div class="q-screen__title"><h2 class="q-h2" data-t="setup.title"></h2></div></div>
+        <div class="q-setup">
+          <div class="q-setup__form q-scroll">
+            <h4 class="q-label" data-t="setup.mode"></h4>
+            <div class="q-seg" id="seg-mode"><button data-mode="sector" id="btn-mode-sector"><span data-t="setup.m_sector"></span></button><button data-mode="quick" id="btn-quick"><span data-t="menu.quick"></span></button><button data-mode="big" id="btn-start"><span data-t="setup.m_big"></span></button></div>
+            <h4 class="q-label" data-t="setup.map"></h4>
+            <div class="q-field"><span><b id="setup-map-name" style="font-weight:500"></b><small id="setup-map-note"></small></span><button class="q-btn q-btn--sm" id="btn-setup-map" style="justify-self:end"><span data-t="setup.change"></span><span data-ico="map"></span></button></div>
+            <h4 class="q-label" data-t="setup.side"></h4>
+            <div class="q-field"><span><b id="setup-side" style="font-weight:500"></b><small data-t="setup.vs"></small></span><button class="q-btn q-btn--sm" id="btn-setup-side" style="justify-self:end"><span data-t="setup.change"></span></button></div>
+            <h4 class="q-label" data-t="setup.enemy"></h4>
+            <div class="q-seg" id="seg-diff"><button data-v="beginner"><span data-t="diff.beginner"></span></button><button data-v="easy"><span data-t="diff.easy"></span></button><button data-v="normal"><span data-t="diff.normal"></span></button><button data-v="hard"><span data-t="diff.hard"></span></button></div>
+            <select id="diff" class="q-sr" tabindex="-1" aria-hidden="true">
+              <option value="beginner" data-t="diff.beginner"></option>
+              <option value="easy" data-t="diff.easy"></option>
+              <option value="normal" selected data-t="diff.normal"></option>
+              <option value="hard" data-t="diff.hard"></option>
+            </select>
+            <p class="q-body" id="diff-note" style="font-size:var(--fs-xs);margin:.5rem 0 0"></p>
+            <h4 class="q-label" data-t="setup.cond"></h4>
+            <div class="q-field"><span data-t="menu.atmo_time"></span><div class="q-seg" data-mirror="atmo-time"><button data-v="morning"><span data-t="atmo.morning"></span></button><button data-v="day"><span data-t="atmo.day"></span></button><button data-v="evening"><span data-t="atmo.evening"></span></button></div></div>
+            <div class="q-field"><span data-t="menu.atmo_weather"></span><div class="q-seg" data-mirror="atmo-weather"><button data-v="clear"><span data-t="atmo.clear"></span></button><button data-v="fog"><span data-t="atmo.fog"></span></button><button data-v="rain"><span data-t="atmo.rain"></span></button></div></div>
+            <select id="atmo-time" class="q-sr" tabindex="-1" aria-hidden="true"><option value="morning" data-t="atmo.morning"></option><option value="day" data-t="atmo.day"></option><option value="evening" data-t="atmo.evening"></option></select>
+            <select id="atmo-weather" class="q-sr" tabindex="-1" aria-hidden="true"><option value="clear" data-t="atmo.clear"></option><option value="fog" data-t="atmo.fog"></option><option value="rain" data-t="atmo.rain"></option></select>
+            <div class="q-field"><span><span data-t="menu.hints"></span><small data-t="setup.hints_s"></small></span><input type="checkbox" class="q-toggle" id="opt-hints" checked style="justify-self:end" /></div>
+          </div>
+          <div class="q-setup__sum">
+            <div class="q-setup__map" id="setup-art"><div class="cap"><div class="q-label" style="color:var(--accent)" id="setup-kicker"></div><div class="q-h2" style="margin-top:.4rem" id="setup-title"></div><p class="q-body" style="margin:.5rem 0 0;max-width:40rem" id="setup-desc"></p></div></div>
+            <div class="q-setup__go">
+              <div class="facts"><div><span class="q-label" data-t="setup.f_side"></span><b id="sum-side"></b></div><div><span class="q-label" data-t="setup.f_enemy"></span><b id="sum-enemy"></b></div><div><span class="q-label" data-t="setup.f_cond"></span><b id="sum-cond"></b></div><div><span class="q-label" data-t="setup.f_time"></span><b id="sum-time"></b></div></div>
+              <button class="q-btn q-btn--primary q-btn--lg" id="btn-go"><span data-t="setup.go"></span><span class="q-kbd">↵</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="q-foot"><span class="hk"><span class="q-kbd">Esc</span><span data-t="nav.esc"></span></span><span class="hk"><span class="q-kbd">↵</span><span data-t="nav.start"></span></span></div>
+      </div>
+    </section>
+
+    <!-- 8. Xəritə seçimi -->
+    <section class="q-screen" data-screen="maps" data-shade="0.84">
+      <div class="q-screen__inner">
+        <div><div class="q-crumbs"><button class="q-btn q-btn--ghost q-btn--sm" data-back><span data-ico="back"></span><span data-t="nav.back"></span></button><span class="path"><span data-t="mm.skirmish"></span> / <b data-t="maps.title"></b></span></div>
+          <div class="q-screen__title"><h2 class="q-h2" data-t="maps.title"></h2><p class="q-body" data-t="maps.lead"></p></div></div>
+        <div class="q-maps q-scroll" id="maps-grid"></div>
+        <div class="q-foot"><span class="hk"><span class="q-kbd">Esc</span><span data-t="nav.esc"></span></span></div>
+      </div>
+    </section>
+
+    <!-- 9. Ordu ensiklopediyası -->
+    <section class="q-screen" data-screen="encyclopedia" data-shade="0.86">
+      <div class="q-screen__inner">
+        <div><div class="q-crumbs"><button class="q-btn q-btn--ghost q-btn--sm" data-back><span data-ico="back"></span><span data-t="nav.back"></span></button><span class="path"><span data-t="nav.main"></span> / <b data-t="mm.ency"></b></span></div>
+          <div class="q-screen__title"><h2 class="q-h2" data-t="ency.title"></h2><div class="q-seg" id="ency-filter" style="margin-left:auto"><button data-v="az" aria-pressed="true"><span data-t="faction.az"></span></button><button data-v="am"><span data-t="faction.am"></span></button><button data-v="all"><span data-t="ency.all"></span></button></div></div></div>
+        <div class="q-ency"><div class="q-ency__list q-scroll" id="ency-list"></div><div class="q-ency__detail q-scroll" id="ency-detail"></div></div>
+        <div class="q-foot"><span class="hk"><span class="q-kbd">Esc</span><span data-t="nav.esc"></span></span><span class="hk"><span class="q-kbd">↑</span><span class="q-kbd">↓</span><span data-t="nav.select"></span></span><span class="sp" data-t="ency.lead"></span></div>
+      </div>
+    </section>
+
+    <!-- 10. Ayarlar -->
+    <section class="q-screen" data-screen="settings" data-shade="0.86">
+      <div class="q-screen__inner">
+        <div><div class="q-crumbs"><button class="q-btn q-btn--ghost q-btn--sm" data-back><span data-ico="back"></span><span data-t="nav.back"></span></button><span class="path"><span data-t="nav.main"></span> / <b data-t="set.title"></b></span></div>
+          <div class="q-screen__title"><h2 class="q-h2" data-t="set.title"></h2><p class="q-body" data-t="set.saved"></p></div></div>
+        <div class="q-settings" id="settings-root"></div>
+        <div class="q-foot"><span class="hk"><span class="q-kbd">Esc</span><span data-t="nav.esc"></span></span></div>
+      </div>
+    </section>
+  </div>
+
+  <div id="game" class="hidden">
+    <canvas id="view"></canvas>
+    <div id="labels"></div>
+    <div id="topbar">
+      <div id="resbar"></div>
+      <div class="topright">
+        <span id="clock">0:00</span>
+        <span id="savemark" class="hidden" data-t="ui.saved"></span>
+        <span id="speed"></span>
+        <span class="tb-sep"></span>
+        <button id="btn-objectives" data-ico="objectives" data-title="ui.objectives"></button>
+        <button id="btn-orbat" data-ico="orbat" data-title="ui.orbat"></button>
+        <button id="btn-pause" data-ico="pause" title="P"></button>
+        <button id="btn-sound" data-ico="sound" title="M"></button>
+        <button id="btn-help" data-ico="help" title="F1"></button>
+        <button id="btn-menu" data-ico="settings" data-title="ui.menu_btn"></button>
+      </div>
+    </div>
+    <div id="soundpanel" class="hidden">
+      <label class="row"><input type="checkbox" id="snd-mute" /> <span data-t="ui.sound_mute"></span> <span class="dim">(M)</span></label>
+      <label><span data-t="ui.sound_master"></span><input type="range" id="snd-master" min="0" max="100" /></label>
+      <label><span data-t="ui.sound_sfx"></span><input type="range" id="snd-sfx" min="0" max="100" /></label>
+      <label><span data-t="ui.sound_music"></span><input type="range" id="snd-music" min="0" max="100" /></label>
+      <label><span data-t="ui.sound_radio"></span><input type="range" id="snd-radio" min="0" max="100" /></label>
+      <div class="dim small" data-t="ui.sound_note"></div>
+      <label class="row"><input type="checkbox" id="opt-hints-game" /> <span data-t="ui.hints"></span></label>
+      <label><span data-t="ui.fx_level"></span><select id="opt-fx"><option value="full" data-t="ui.fx_full"></option><option value="light" data-t="ui.fx_light"></option></select></label>
+      <label class="row"><input type="checkbox" id="opt-freecam" /> <span data-t="ui.free_cam"></span></label>
+      <label><span data-t="menu.atmo_time"></span><select id="atmo-time-game"><option value="morning" data-t="atmo.morning"></option><option value="day" data-t="atmo.day"></option><option value="evening" data-t="atmo.evening"></option></select></label>
+      <label><span data-t="menu.atmo_weather"></span><select id="atmo-weather-game"><option value="clear" data-t="atmo.clear"></option><option value="fog" data-t="atmo.fog"></option><option value="rain" data-t="atmo.rain"></option></select></label>
+      <label class="row"><input type="checkbox" id="opt-shake" /> <span data-t="ui.cam_shake"></span></label>
+    </div>
+    <div id="objectives" class="hidden"></div>
+    <div id="tacpause" class="hidden"><span data-t="tac.banner"></span><small data-t="tac.hint"></small></div>
+    <div id="quickbar" class="hidden"></div>
+    <div id="messages"></div>
+    <div id="radio" class="fade"></div>
+    <div id="tutorial" class="hidden">
+      <div class="tut-head"><span id="tut-progress"></span><span id="tut-good" class="hidden" data-t="tut.good"></span><select id="tut-ch"></select></div>
+      <h3 id="tut-title"></h3>
+      <p id="tut-text"></p>
+      <div class="tut-buttons">
+        <button id="tut-back" data-t="tut.back"></button>
+        <button id="tut-next" class="primary" data-t="tut.begin"></button>
+        <button id="tut-play" class="primary hidden" data-t="tut.play"></button>
+        <button id="tut-stay" class="hidden" data-t="tut.stay"></button>
+        <button id="tut-menu" class="hidden" data-t="tut.menu"></button>
+        <button id="tut-skip" data-t="tut.skip"></button>
+        <button id="tut-close" class="ghost" data-t="tut.close"></button>
+      </div>
+    </div>
+    <div id="hintbox" class="hidden">
+      <div class="hint-head"><b data-t="hint.title"></b><button id="hint-x" title="×">×</button></div>
+      <p id="hint-text"></p>
+      <button id="hint-off" class="link" data-t="hint.off"></button>
+    </div>
+    <div id="zoombox"><button id="btn-zoomin" data-title="ui.zoom_in">+</button><button id="btn-zoomout" data-title="ui.zoom_out">−</button></div>
+    <div id="army" class="hidden"></div>
+    <div id="bottom">
+      <div id="minimap-wrap"><canvas id="minimap"></canvas><div id="minimap-bar"><span class="q-label" id="minimap-name"></span><button id="btn-mini-symbols" data-ico="layers" data-title="mini.layers"></button><button id="btn-mini-alert" data-ico="target" data-title="mini.alert"></button><button id="btn-mini-objective" data-ico="objectives" data-title="mini.objective"></button></div></div>
+      <div id="selection"></div>
+      <div id="commands"></div>
+    </div>
+    <div id="selbox"></div>
+    <div id="pausebox" class="overlay hidden">
+      <div class="panel q-pause">
+        <div class="q-pause__head"><div class="q-label" id="pause-info"></div><h2 data-t="ui.paused"></h2></div>
+        <div class="q-pause__nav">
+          <button id="btn-resume" class="q-btn q-btn--primary"><span data-ico="play"></span><span data-t="ui.resume"></span><span class="q-kbd" style="margin-left:auto">Esc</span></button>
+          <button id="btn-p-objectives" class="q-btn"><span data-ico="objectives"></span><span data-t="pause.objectives"></span></button>
+          <button id="btn-p-tips" class="q-btn hidden"><span data-ico="help"></span><span data-t="pause.tips"></span></button>
+          <button id="btn-p-settings" class="q-btn"><span data-ico="settings"></span><span data-t="pause.settings"></span></button>
+          <button id="btn-p-help" class="q-btn"><span data-ico="help"></span><span data-t="pause.help"></span><span class="q-kbd" style="margin-left:auto">F1</span></button>
+          <button id="btn-p-exit" class="q-btn q-btn--danger"><span data-ico="exit"></span><span data-t="pause.exit"></span></button>
+        </div>
+        <div class="q-pause__slots"><div class="q-label" data-t="pause.slots"></div><div id="slots"></div><p class="dim small" style="margin:0;font-size:var(--fs-2xs)" data-t="slot.keys"></p></div>
+      </div>
+    </div>
+    <div id="help" class="overlay hidden">
+      <div class="panel help">
+        <h2 data-t="help.title"></h2>
+        <p data-t="help.controls"></p>
+        <div id="legend"></div>
+        <p data-t="help.econ"></p>
+        <p data-t="help.build"></p>
+        <p data-t="help.combat"></p>
+        <p data-t="help.squads"></p>
+        <p data-t="help.ballistics"></p>
+        <p data-t="help.recon"></p>
+        <p data-t="help.fog"></p>
+        <p data-t="help.supply"></p>
+        <p data-t="help.goal"></p>
+        <p class="credits" data-t="help.credits"></p>
+        <p class="dim" data-t="menu.note"></p>
+      </div>
+    </div>
+    <div id="end" class="overlay hidden">
+      <div class="panel">
+        <div class="q-end__band" id="end-band"><div class="q-label" id="end-kicker"></div><h1 id="end-title"></h1><p id="end-text"></p></div>
+        <div id="end-score" class="hidden"></div>
+        <div id="end-stats"></div>
+        <div class="q-end__act"><button id="btn-end-menu" class="q-btn q-btn--ghost"><span data-ico="exit"></span><span data-t="end.menu"></span></button><button id="btn-cp" class="q-btn q-btn--primary q-btn--lg hidden" data-t="end.checkpoint"></button><button id="btn-again" class="q-btn q-btn--primary q-btn--lg" data-t="end.again"></button></div>
+      </div>
+    </div>
+  </div>
+<script>
+(function(){
+  var oneShot=false, active=false, gotMouseUp=false, fake=new WeakSet();
+  var btn=document.getElementById('btn-rclick');
+  function setShot(v){oneShot=v; if(btn) btn.classList.toggle('on',v);}
+  if(btn) btn.addEventListener('click',function(){setShot(!oneShot);});
+  window.addEventListener('keydown',function(e){if(e.key==='Escape'&&oneShot)setShot(false);},true);
+  function isMap(t){return t&&(t.id==='view'||t.id==='minimap');}
+  function fire(t,type,e,Ctor){
+    var o={bubbles:true,cancelable:true,composed:true,view:window,clientX:e.clientX,clientY:e.clientY,screenX:e.screenX,screenY:e.screenY,button:2,buttons:/down/.test(type)?2:0,shiftKey:e.shiftKey,ctrlKey:e.ctrlKey,altKey:false,metaKey:e.metaKey};
+    if(window.PointerEvent&&Ctor===window.PointerEvent){o.pointerId=e.pointerId||1;o.pointerType='mouse';o.isPrimary=true;}
+    var ev=new Ctor(type,o); fake.add(ev); t.dispatchEvent(ev);
+  }
+  var tgt=null;
+  window.addEventListener('pointerdown',function(e){
+    if(fake.has(e))return;
+    if(e.button===0&&isMap(e.target)&&(e.altKey||oneShot)){
+      active=true; gotMouseUp=false; tgt=e.target; e.stopImmediatePropagation();
+      fire(tgt,'pointerdown',e,PointerEvent);
+    }
+  },true);
+  window.addEventListener('mousedown',function(e){
+    if(fake.has(e)||!active)return;
+    e.stopImmediatePropagation(); fire(tgt,'mousedown',e,MouseEvent);
+  },true);
+  window.addEventListener('pointerup',function(e){
+    if(fake.has(e)||!active)return;
+    e.stopImmediatePropagation(); fire(tgt,'pointerup',e,PointerEvent);
+  },true);
+  window.addEventListener('mouseup',function(e){
+    if(fake.has(e)||!active)return;
+    e.stopImmediatePropagation(); fire(tgt,'mouseup',e,MouseEvent); fire(tgt,'contextmenu',e,MouseEvent); gotMouseUp=true;
+  },true);
+  window.addEventListener('click',function(e){
+    if(fake.has(e)||!active)return;
+    e.stopImmediatePropagation();
+    if(!gotMouseUp) fire(tgt,'contextmenu',e,MouseEvent);
+    active=false; tgt=null; if(oneShot) setShot(false);
+  },true);
+})();
+</script>
+</body>
+</html>
