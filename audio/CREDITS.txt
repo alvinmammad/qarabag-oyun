@@ -3,13 +3,23 @@ Qarabağ: Müasir Cəbhə — səslər və musiqi
 Bütün səs effektləri (atəş, partlayış, dron, mühərrik, radio cavabları, xəbərdarlıqlar)
 oyunun öz kodu ilə brauzerdə sintez olunur: src/audio/sfx.ts, src/audio/dsp.ts.
 
-Musiqi (music/*.ogg, music/*.mp3, v0.70.0-dan): ACE-Step 1.5 modeli ilə yaradılıb
-(https://github.com/ace-step/ACE-Step-1.5, model: ACE-Step/Ace-Step1.5, acestep-v15-turbo + 5Hz LM 1.7B,
-lisenziya MIT). Promptlarda yalnız ümumi üslub təsvirləri var (sənətçi adı, mövcud mahnı yoxdur).
-Generator: tools/music/generate-soundtrack.py (Colab T4, 18.12.2026), seçimi Elvin edib, emal:
-tools/music/master-music.py (səssiz sonun kəsilməsi, dövr nöqtələri, LUFS-a görə səviyyə).
-Hər parçanın toxumu və promptu: tools/music/meta.json və docs/audio/SOUNDTRACK.md.
-Əvvəlki sintez fon musiqisi (tools/make-music.ts) artıq oyuna daxil edilmir.
+Musiqi (music/*.ogg, music/*.mp3; menu, briefing, calm, ambient, defeat, victory; v0.90.0-dan): Elvinin seçimi, bəstə və aranjiman
+bu oyun üçün Claude ilə hazırlanıb. İstifadə olunan səslər:
+  - Zərb alətləri (qaval, davul): Berklee Intersectional Soundbox Archive (BISA), Berklee College of Music,
+    https://remix.berklee.edu, ifaçılar Stefanos Athinaios, Keerthana Sudarshan, Mike Parvizi, lisenziya CC BY 4.0
+    (https://creativecommons.org/licenses/by/4.0/). Dəyişiklik: kəsilib, səviyyəsi və tembri dəyişdirilib, qarışdırılıb.
+  - Orkestr alətləri, arfa, böyük barabanlar: VSCO 2 Community Edition (Versilian Studios), CC0.
+  - Köhnə qramofon yazıları, Wikimedia Commons-da ictimai mülkiyyət kimi göstərilib: "Qarabağ şikəstəsi" (menu, ambient),
+    A. Oqanezaşvili "Hümayun" 1930 (briefing), "Xaric Segah" təqr. 1930 (calm), C. Qaryağdıoğlu "Arazbarı" (ambient).
+    Dəyişiklik: küy azaldılıb, ton uyğunlaşdırılıb, cümlələr seçilib.
+  - Sintez səsləri (puls, braam qatı, sub, külək) kodla yaradılıb.
+
+Təbiət fonu (nature.ogg, nature.mp3, v0.90.0-dan): real sahə yazıları, Blanket layihəsindən
+(https://github.com/rafaelmardojai/blanket, SOUNDS_LICENSING.md). Dəyişiklik: alçaq uğultu kəsilib, tikişsiz dövr düzəldilib
+(tools/nature/make-nature.py).
+  - külək: felix.blume, https://freesound.org/people/felix.blume/sounds/217506/, redaktə Porrumentzio, CC0
+  - quşlar: kvgarlic, https://freesound.org/people/kvgarlic/sounds/156826/, redaktə Porrumentzio, CC0
+  - cırcıramalar: Lisa Redfern, https://soundbible.com/2083-Crickets-Chirping-At-Night.html, ictimai mülkiyyət
 
 Telsiz danışıqları (radio.ogg, radio.mp3) azərbaycanca mətndən oflayn sintez olunub: tools/make-radio.py.
 Mətnlər data/radio.json-dadır. Sonra radio effekti (zolaq filtri, təhrif, xışıltı) oyunun öz skripti ilə əlavə olunub.
@@ -38,7 +48,6 @@ müəllif göstərmək tələb olunmur (minnətdarlıqla göstəririk). Ayrıca 
   - "Cannon fire" — lordsonny, Pixabay #161072 (tank topu; 30 mm topun səsi də bundan qurulub)
 
 Bundan başqa kənar səs faylı, nümunə (sample) və ya başqasının musiqisi istifadə olunmayıb.
-(Musiqi süni intellektlə yaradılıb; başqasının musiqisindən nümunə götürülməyib.)
 
 Licensed (purchased) libraries, used under the owner's licence, shipped only as processed game audio inside weapons.ogg/mp3:
 - Sound Effects Bible (SFXBible): Russian PKM machine gun, close perspective (single, double, rapid singles, short and long bursts)
