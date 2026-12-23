@@ -608,5 +608,26 @@
     "license": "CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)",
     "source": "https://sketchfab.com/3d-models/military-tent-hangar-409eb523e1d345adb7b3bb29a96d3be9",
     "note": "Qeyri-kommersiya: pulsuz oyunda olar, reklamlı və ya pullu saytda olmaz"
+  },
+  {
+    "model": "vehicles/mortar_120",
+    "title": "120迫击炮 (120 mm minaatan; səhnədən yalnız minaatanın özü götürülüb)",
+    "author": "yeyeye4123 (https://sketchfab.com/yeyeye4123)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/120-91c22766562b467fa3773778df5dde96"
+  },
+  {
+    "model": "vehicles/d30",
+    "title": "D-30 howitzer",
+    "author": "42manako (https://sketchfab.com/42manako)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/d-30-howitzer-0f37641766054d9c9ff0666158b26426"
+  },
+  {
+    "model": "vehicles/sau_2s3",
+    "title": "2S3 Akatsiya",
+    "author": "42manako (https://sketchfab.com/42manako)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/2s3-akatsiya-cbfb72a9b15b4d7ca3f7350a040641b7"
   }
 ]

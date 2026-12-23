@@ -130,3 +130,16 @@ Elvinin 23 dekabrda göndərdiyi dron səsləri (v0.93.0). Oyuna yalnız emal ol
   - qısa vızıltı keçidi: freesound.org #854352 (istifadəçi #71257, önizləmə faylı; lisenziya yoxlanmayıb)
   İstifadə olunmayıb (oyunda helikopter yoxdur, Mi-8/Ka-27 üçün saxlanır): helicopter flyby — blendertimer #8114,
   chrysalyn #537641, freesound_community #64248, #68121 (Pixabay).
+
+Elvinin 23 dekabrda göndərdiyi minaatan və haubitsa səsləri (v0.95.0; "minaatan&haubitsa" qovluğu, 22 qeyd).
+Oyuna yalnız emal olunmuş halda girir, xam fayllar repoda saxlanmır (alınmış kitabxana qovluğunda saxlanır):
+  - 120 mm minaatan atəşi: "120 mm mortar fire" — multiple shots, one shot 2, one shot with loading 3,
+    one shot with loading and fire command 2/4/8 (#316801, #316807, #316817, #316819, #316821, #316825)
+  - mortar shell 2 — tommylynn, Pixabay #371034 (qısa ardıcıl atəşlər, uzaq variantlar)
+  - uzaq "tump" səsləri: "Frwk Misc Distant 01" (#1149811), "Fireworks Single Tube Mortar Rainbow Mine with Whistle"
+    (#158587, #158589, #158590; enən fit aşağı tona salınıb — düşən mərminin fiti)
+  - 105 mm haubitsa: "105mm Howitzer WWII cannon" — close dist behind, very close dist on mechanism, far dist right,
+    hər biri 5 atəş (#431095, #431100, #431096)
+  - minaatan minasının partlaması: Bluezone "BC0277 explosion mortar" 003-02/03/05, distant 001-01, 002-01/02,
+    distant urban 001-03 (#535100–#535123); "EFX EXT Mortar Explosion 04" (#205757)
+  Lisenziyaları faylların adından götürülüb, ayrıca yoxlanmayıb (Elvinin göndərdiyi fayllar).
