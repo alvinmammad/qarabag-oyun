@@ -21,8 +21,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Qarabağ: Müasir Cəbhə</title>
   <meta name="claude:search" content="Brauzerdə oynanan 3D real vaxt strategiya oyunu (RTS). Oyunçu bir tərəfi seçir, baza qurur, resurs toplayır, piyada, tank, artilleriya, PUA və hava hücumundan müdafiə bölmələri istehsal edir və AI rəqibin qərargahını məhv etməyə çalışır. Dağlı, çaylı, meşəli və yollu xəritə, döyüş dumanı və mini xəritə var. Real time strategy, RTS, strategiya oyunu." />
-  <script type="module" crossorigin src="./assets/index-CnAtdjfX.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Bdu1bSWg.css">
+  <script type="module" crossorigin src="./assets/index-DFgtL3B8.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-vdksRmun.css">
 </head>
 <body class="q-root">
   <!-- 11. Yükləmə ekranı (MAIN_MENU_DESIGN.md §11) -->
@@ -70,41 +70,25 @@
       <div class="q-screen__inner">
         <div><div class="q-crumbs"><button class="q-btn q-btn--ghost q-btn--sm" data-back><span data-ico="back"></span><span data-t="nav.back"></span></button><span class="path"><span data-t="nav.main"></span> / <b data-t="camp.title"></b></span></div>
           <div class="q-screen__title"><h2 class="q-h2" data-t="camp.title"></h2><p class="q-body" data-t="camp.lead"></p></div></div>
-        <div class="q-camps">
-          <button class="q-camp" data-go="historical" id="btn-camp-hist">
-            <span class="q-chip q-chip--ok"><span id="camp-ready-n"></span>&nbsp;<span data-t="camp.ready_chip"></span></span>
-            <div class="q-camp__art" id="camp-art-hist"></div>
-            <div class="q-camp__body"><div class="q-label" data-t="camp.hist_k"></div><div class="q-h3" data-t="camp.hist_t"></div><p class="q-body" style="margin:0" data-t="camp.hist_p"></p>
-              <div class="q-camp__facts"><div><span class="q-label" data-t="camp.f_sectors"></span><b id="camp-n"></b></div><div><span class="q-label" data-t="camp.f_ready"></span><b id="camp-ready"></b></div><div><span class="q-label" data-t="camp.f_scale"></span><b data-t="maps.km4"></b></div></div></div>
-          </button>
-          <button class="q-camp" data-go="alternative" id="btn-camp-alt">
-            <span class="q-chip q-chip--info" data-t="camp.scen_chip"></span>
-            <div class="q-camp__art" id="camp-art-alt"></div>
-            <div class="q-camp__body"><div class="q-label" data-t="camp.alt_k"></div><div class="q-h3" data-t="camp.alt_t"></div><p class="q-body" style="margin:0" data-t="camp.alt_p"></p>
-              <div class="q-camp__facts"><div><span class="q-label" data-t="camp.f_scen"></span><b>3</b></div><div><span class="q-label" data-t="camp.f_vars"></span><b data-t="camp.vars"></b></div></div></div>
-          </button>
-          <button class="q-camp" id="btn-camp-mission">
-            <span class="q-chip q-chip--ok" data-t="camp.mis_chip"></span>
-            <div class="q-camp__art" id="camp-art-mis"></div>
-            <div class="q-camp__body"><div class="q-label" data-t="camp.mis_k"></div><div class="q-h3" data-t="mission.m01.title"></div><p class="q-body" style="margin:0" data-t="camp.mis_p"></p></div>
-          </button>
-          <button class="q-camp" id="btn-camp-mission2">
-            <span class="q-chip q-chip--ok" data-t="camp.mis_chip"></span>
-            <div class="q-camp__art" id="camp-art-mis2"></div>
-            <div class="q-camp__body"><div class="q-label" data-t="camp.mis2_k"></div><div class="q-h3" data-t="mission.m02.title"></div><p class="q-body" style="margin:0" data-t="camp.mis2_p"></p></div>
-          </button>
-          <button class="q-camp" id="btn-camp-mission3">
-            <span class="q-chip q-chip--ok" data-t="camp.mis_chip"></span>
-            <div class="q-camp__art" id="camp-art-mis3"></div>
-            <div class="q-camp__body"><div class="q-label" data-t="camp.mis3_k"></div><div class="q-h3" data-t="mission.m03.title"></div><p class="q-body" style="margin:0" data-t="camp.mis3_p"></p></div>
-          </button>
-          <button class="q-camp" id="btn-camp-mission4">
-            <span class="q-chip q-chip--ok" data-t="camp.mis_chip"></span>
-            <div class="q-camp__art" id="camp-art-mis4"></div>
-            <div class="q-camp__body"><div class="q-label" data-t="camp.mis4_k"></div><div class="q-h3" data-t="mission.m04.title"></div><p class="q-body" style="margin:0" data-t="camp.mis4_p"></p></div>
-          </button>
+        <div class="q-c44" id="c44">
+          <div class="q-c44__map" id="c44-map"></div>
+          <div class="q-c44__side">
+            <div class="q-c44__card" id="c44-card"></div>
+            <div class="q-c44__other">
+              <div class="q-label" data-t="c44.other"></div>
+              <button class="q-camp q-camp--row" data-go="historical" id="btn-camp-hist">
+                <div class="q-camp__art" id="camp-art-hist"></div>
+                <div class="q-camp__body"><div class="q-label" data-t="camp.hist_k"></div><div class="q-h3" data-t="camp.hist_t"></div><span class="q-chip q-chip--ok"><span id="camp-ready-n"></span>&nbsp;<span data-t="camp.ready_chip"></span></span></div>
+              </button>
+              <button class="q-camp q-camp--row" data-go="alternative" id="btn-camp-alt">
+                <div class="q-camp__art" id="camp-art-alt"></div>
+                <div class="q-camp__body"><div class="q-label" data-t="camp.alt_k"></div><div class="q-h3" data-t="camp.alt_t"></div><span class="q-chip q-chip--info" data-t="camp.scen_chip"></span></div>
+              </button>
+            </div>
+          </div>
+          <div class="q-c44__time" id="c44-time"></div>
         </div>
-        <div class="q-foot"><span class="hk"><span class="q-kbd">Esc</span><span data-t="nav.esc"></span></span><span class="hk"><span class="q-kbd">↵</span><span data-t="nav.open"></span></span></div>
+        <div class="q-foot"><span class="hk"><span class="q-kbd">Esc</span><span data-t="nav.esc"></span></span><span class="hk"><span class="q-kbd">←</span><span class="q-kbd">→</span><span data-t="c44.nav"></span></span><span class="hk"><span class="q-kbd">↵</span><span data-t="c44.play"></span></span></div>
       </div>
     </section>
 
