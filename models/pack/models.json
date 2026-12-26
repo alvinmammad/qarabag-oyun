@@ -1,0 +1,2941 @@
+{
+ "project": "Qarabağ: Müasir Cəbhə",
+ "units": "scale tətbiq olunandan sonra 1 vahid = 1 metr",
+ "models": [
+  {
+   "id": "tank",
+   "file": "models/tank.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "T-72 tankı (Azərbaycan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.6,
+    "height_y": 3.77,
+    "length_z": 9.94
+   },
+   "triangles": {
+    "near": 7211,
+    "far": 1462
+   },
+   "bytes": 329736,
+   "lodDistance": 80,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "turret",
+    "barrel"
+   ],
+   "insideTurret": [
+    "barrel"
+   ],
+   "animations": [],
+   "note": null,
+   "preview": "previews/tank_views.jpg"
+  },
+  {
+   "id": "tank_am",
+   "file": "models/tank_am.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "T-72 tankı (Ermənistan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.6,
+    "height_y": 3.77,
+    "length_z": 9.94
+   },
+   "triangles": {
+    "near": 7211,
+    "far": 1462
+   },
+   "bytes": 301372,
+   "lodDistance": 80,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "turret",
+    "barrel"
+   ],
+   "insideTurret": [
+    "barrel"
+   ],
+   "animations": [],
+   "note": null,
+   "preview": "previews/tank_views.jpg"
+  },
+  {
+   "id": "ifv",
+   "file": "models/ifv.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "BMP-2 (Azərbaycan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.16,
+    "height_y": 3.53,
+    "length_z": 6.73
+   },
+   "triangles": {
+    "near": 6014,
+    "far": 1195
+   },
+   "bytes": 276996,
+   "lodDistance": 54,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "turret",
+    "atgm",
+    "barrel"
+   ],
+   "insideTurret": [
+    "atgm",
+    "barrel"
+   ],
+   "animations": [],
+   "note": null,
+   "preview": "previews/ifv_views.jpg"
+  },
+  {
+   "id": "ifv_am",
+   "file": "models/ifv_am.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "BMP-2 (Ermənistan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.16,
+    "height_y": 3.53,
+    "length_z": 6.73
+   },
+   "triangles": {
+    "near": 6014,
+    "far": 1195
+   },
+   "bytes": 253836,
+   "lodDistance": 54,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "turret",
+    "atgm",
+    "barrel"
+   ],
+   "insideTurret": [
+    "atgm",
+    "barrel"
+   ],
+   "animations": [],
+   "note": null,
+   "preview": "previews/ifv_views.jpg"
+  },
+  {
+   "id": "2s3",
+   "file": "models/2s3.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "2S3 özüyeriyən haubitsa (Azərbaycan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.24,
+    "height_y": 4.7,
+    "length_z": 8.74
+   },
+   "triangles": {
+    "near": 5028,
+    "far": 869
+   },
+   "bytes": 214020,
+   "lodDistance": 70,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "barrel",
+    "turret"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": "barrel qüllənin içində deyil, ayrıca düyündür. modelLoader.js bunu özü düzəldir",
+   "preview": "previews/2s3_views.jpg"
+  },
+  {
+   "id": "2s3_am",
+   "file": "models/2s3_am.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "2S3 özüyeriyən haubitsa (Ermənistan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.24,
+    "height_y": 4.7,
+    "length_z": 8.74
+   },
+   "triangles": {
+    "near": 5028,
+    "far": 869
+   },
+   "bytes": 174860,
+   "lodDistance": 70,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "barrel",
+    "turret"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": "barrel qüllənin içində deyil, ayrıca düyündür. modelLoader.js bunu özü düzəldir",
+   "preview": "previews/2s3_views.jpg"
+  },
+  {
+   "id": "shilka",
+   "file": "models/shilka.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "ZSU-23-4 Şilka (Azərbaycan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.12,
+    "height_y": 3.93,
+    "length_z": 6.53
+   },
+   "triangles": {
+    "near": 6484,
+    "far": 1298
+   },
+   "bytes": 284676,
+   "lodDistance": 52,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "turret",
+    "barrel",
+    "radar"
+   ],
+   "insideTurret": [
+    "barrel",
+    "radar"
+   ],
+   "animations": [],
+   "note": null,
+   "preview": "previews/shilka_views.jpg"
+  },
+  {
+   "id": "shilka_am",
+   "file": "models/shilka_am.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "ZSU-23-4 Şilka (Ermənistan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.12,
+    "height_y": 3.93,
+    "length_z": 6.53
+   },
+   "triangles": {
+    "near": 6484,
+    "far": 1298
+   },
+   "bytes": 263392,
+   "lodDistance": 52,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "turret",
+    "barrel",
+    "radar"
+   ],
+   "insideTurret": [
+    "barrel",
+    "radar"
+   ],
+   "animations": [],
+   "note": null,
+   "preview": "previews/shilka_views.jpg"
+  },
+  {
+   "id": "sam_osa",
+   "file": "models/sam_osa.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "9K33 Osa (Azərbaycan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.18,
+    "height_y": 4.87,
+    "length_z": 9.14
+   },
+   "triangles": {
+    "near": 4698,
+    "far": 1166
+   },
+   "bytes": 262000,
+   "lodDistance": 73,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "turret",
+    "launcher",
+    "radar",
+    "wheels"
+   ],
+   "insideTurret": [
+    "launcher",
+    "radar"
+   ],
+   "animations": [],
+   "note": "wheels bir düyündür, təkərlər ayrıca fırlanmır",
+   "preview": "previews/sam_osa_views.jpg"
+  },
+  {
+   "id": "sam_osa_am",
+   "file": "models/sam_osa_am.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "9K33 Osa (Ermənistan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.18,
+    "height_y": 4.87,
+    "length_z": 9.14
+   },
+   "triangles": {
+    "near": 4698,
+    "far": 1166
+   },
+   "bytes": 225084,
+   "lodDistance": 73,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "turret",
+    "launcher",
+    "radar",
+    "wheels"
+   ],
+   "insideTurret": [
+    "launcher",
+    "radar"
+   ],
+   "animations": [],
+   "note": "wheels bir düyündür, təkərlər ayrıca fırlanmır",
+   "preview": "previews/sam_osa_views.jpg"
+  },
+  {
+   "id": "buk",
+   "file": "models/buk.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "Buk (9A310) (Azərbaycan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.24,
+    "height_y": 4.65,
+    "length_z": 8.48
+   },
+   "triangles": {
+    "near": 6386,
+    "far": 1376
+   },
+   "bytes": 295560,
+   "lodDistance": 68,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "turret",
+    "launcher"
+   ],
+   "insideTurret": [
+    "launcher"
+   ],
+   "animations": [],
+   "note": null,
+   "preview": "previews/buk_views.jpg"
+  },
+  {
+   "id": "buk_am",
+   "file": "models/buk_am.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "Buk (9A310) (Ermənistan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.24,
+    "height_y": 4.65,
+    "length_z": 8.48
+   },
+   "triangles": {
+    "near": 6386,
+    "far": 1376
+   },
+   "bytes": 270820,
+   "lodDistance": 68,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "turret",
+    "launcher"
+   ],
+   "insideTurret": [
+    "launcher"
+   ],
+   "animations": [],
+   "note": null,
+   "preview": "previews/buk_views.jpg"
+  },
+  {
+   "id": "grad",
+   "file": "models/grad.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "BM-21 Qrad (Azərbaycan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 2.66,
+    "height_y": 3.08,
+    "length_z": 7.41
+   },
+   "triangles": {
+    "near": 4852,
+    "far": 766
+   },
+   "bytes": 257784,
+   "lodDistance": 59,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "turret",
+    "launcher",
+    "wheels"
+   ],
+   "insideTurret": [
+    "launcher"
+   ],
+   "animations": [],
+   "note": "wheels bir düyündür, təkərlər ayrıca fırlanmır",
+   "preview": "previews/grad_views.jpg"
+  },
+  {
+   "id": "grad_am",
+   "file": "models/grad_am.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "BM-21 Qrad (Ermənistan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 2.66,
+    "height_y": 3.08,
+    "length_z": 7.41
+   },
+   "triangles": {
+    "near": 4852,
+    "far": 766
+   },
+   "bytes": 221848,
+   "lodDistance": 59,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "turret",
+    "launcher",
+    "wheels"
+   ],
+   "insideTurret": [
+    "launcher"
+   ],
+   "animations": [],
+   "note": "wheels bir düyündür, təkərlər ayrıca fırlanmır",
+   "preview": "previews/grad_views.jpg"
+  },
+  {
+   "id": "smerch",
+   "file": "models/smerch.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "BM-30 Smerç (Azərbaycan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.34,
+    "height_y": 4.5,
+    "length_z": 12.13
+   },
+   "triangles": {
+    "near": 5646,
+    "far": 1368
+   },
+   "bytes": 269048,
+   "lodDistance": 97,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "turret",
+    "launcher",
+    "wheels"
+   ],
+   "insideTurret": [
+    "launcher"
+   ],
+   "animations": [],
+   "note": "wheels bir düyündür, təkərlər ayrıca fırlanmır",
+   "preview": "previews/smerch_views.jpg"
+  },
+  {
+   "id": "smerch_am",
+   "file": "models/smerch_am.glb",
+   "part": 1,
+   "category": "Zirehli və artilleriya texnikası",
+   "description": "BM-30 Smerç (Ermənistan rəngləri)",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.34,
+    "height_y": 4.5,
+    "length_z": 12.13
+   },
+   "triangles": {
+    "near": 5646,
+    "far": 1368
+   },
+   "bytes": 232192,
+   "lodDistance": 97,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "turret",
+    "launcher",
+    "wheels"
+   ],
+   "insideTurret": [
+    "launcher"
+   ],
+   "animations": [],
+   "note": "wheels bir düyündür, təkərlər ayrıca fırlanmır",
+   "preview": "previews/smerch_views.jpg"
+  },
+  {
+   "id": "kamaz",
+   "file": "models/kamaz.glb",
+   "part": 1,
+   "category": "Yük və xidməti maşınlar",
+   "description": "KamAZ-43118, tentli yük maşını",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.0,
+    "height_y": 3.38,
+    "length_z": 9.31
+   },
+   "triangles": {
+    "near": 6166,
+    "far": 1360
+   },
+   "bytes": 195044,
+   "lodDistance": 74,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "wheels",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_ml",
+    "wheel_mr",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/kamaz_views.jpg"
+  },
+  {
+   "id": "ural",
+   "file": "models/ural.glb",
+   "part": 1,
+   "category": "Yük və xidməti maşınlar",
+   "description": "Ural-4320, tentli yük maşını",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 2.64,
+    "height_y": 3.14,
+    "length_z": 7.38
+   },
+   "triangles": {
+    "near": 4661,
+    "far": 737
+   },
+   "bytes": 201496,
+   "lodDistance": 59,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "wheels"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": "wheels bir düyündür, təkərlər ayrıca fırlanmır",
+   "preview": "previews/ural_views.jpg"
+  },
+  {
+   "id": "fuel_truck",
+   "file": "models/fuel_truck.glb",
+   "part": 1,
+   "category": "Yük və xidməti maşınlar",
+   "description": "KamAZ yanacaqdaşıyan",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.0,
+    "height_y": 3.18,
+    "length_z": 8.95
+   },
+   "triangles": {
+    "near": 2987,
+    "far": 638
+   },
+   "bytes": 137984,
+   "lodDistance": 72,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "wheels",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_ml",
+    "wheel_mr",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/fuel_truck_views.jpg"
+  },
+  {
+   "id": "ambulance",
+   "file": "models/ambulance.glb",
+   "part": 1,
+   "category": "Yük və xidməti maşınlar",
+   "description": "UAZ-452 təcili yardım",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 2.36,
+    "height_y": 2.33,
+    "length_z": 4.55
+   },
+   "triangles": {
+    "near": 2996,
+    "far": 692
+   },
+   "bytes": 128976,
+   "lodDistance": 36,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "wheels",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Yanlardakı və arxadakı ağ dairələr aypara üçün boş saxlanılıb",
+   "preview": "previews/ambulance_views.jpg"
+  },
+  {
+   "id": "car_vaz2107",
+   "file": "models/car_vaz2107.glb",
+   "part": 1,
+   "category": "Mülki maşınlar",
+   "description": "VAZ-2107",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 1.97,
+    "height_y": 1.43,
+    "length_z": 4.16
+   },
+   "triangles": {
+    "near": 2208,
+    "far": 484
+   },
+   "bytes": 100644,
+   "lodDistance": 33,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "wheels",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/car_vaz2107_views.jpg"
+  },
+  {
+   "id": "car_niva",
+   "file": "models/car_niva.glb",
+   "part": 1,
+   "category": "Mülki maşınlar",
+   "description": "VAZ-2121 Niva",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 2.06,
+    "height_y": 1.62,
+    "length_z": 3.8
+   },
+   "triangles": {
+    "near": 2352,
+    "far": 458
+   },
+   "bytes": 126804,
+   "lodDistance": 30,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "wheels",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/car_niva_views.jpg"
+  },
+  {
+   "id": "bus_paz",
+   "file": "models/bus_paz.glb",
+   "part": 1,
+   "category": "Mülki maşınlar",
+   "description": "PAZ-3205 avtobus",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.11,
+    "height_y": 2.96,
+    "length_z": 7.06
+   },
+   "triangles": {
+    "near": 2400,
+    "far": 456
+   },
+   "bytes": 155500,
+   "lodDistance": 56,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "wheels",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/bus_paz_views.jpg"
+  },
+  {
+   "id": "mi8",
+   "file": "models/mi8.glb",
+   "part": 1,
+   "category": "Hava texnikası",
+   "description": "Mi-8/Mi-17 nəqliyyat helikopteri, silahsız",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 20.4,
+    "height_y": 4.96,
+    "length_z": 24.97
+   },
+   "triangles": {
+    "near": 5769,
+    "far": 1021
+   },
+   "bytes": 212796,
+   "lodDistance": 200,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "door",
+    "rotor",
+    "tail_rotor"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Ölçü vint daxil. door sürüşən qapıdır",
+   "preview": "previews/mi8_views.jpg"
+  },
+  {
+   "id": "ka27",
+   "file": "models/ka27.glb",
+   "part": 1,
+   "category": "Hava texnikası",
+   "description": "Ka-27/Ka-32 helikopteri, silahsız",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 15.33,
+    "height_y": 5.52,
+    "length_z": 15.61
+   },
+   "triangles": {
+    "near": 5530,
+    "far": 846
+   },
+   "bytes": 191984,
+   "lodDistance": 125,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "rotor_bottom",
+    "rotor_top"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Ölçü vint daxil. İki vint əks istiqamətdə fırlanır",
+   "preview": "previews/ka27_views.jpg"
+  },
+  {
+   "id": "an2",
+   "file": "models/an2.glb",
+   "part": 1,
+   "category": "Hava texnikası",
+   "description": "An-2 təyyarəsi",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 18.18,
+    "height_y": 4.5,
+    "length_z": 12.53
+   },
+   "triangles": {
+    "near": 4214,
+    "far": 1137
+   },
+   "bytes": 157808,
+   "lodDistance": 145,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "prop"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/an2_views.jpg"
+  },
+  {
+   "id": "tb2",
+   "file": "models/tb2.glb",
+   "part": 1,
+   "category": "Hava texnikası",
+   "description": "Bayraktar TB2, silahsız",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 12.0,
+    "height_y": 2.24,
+    "length_z": 6.92
+   },
+   "triangles": {
+    "near": 4368,
+    "far": 868
+   },
+   "bytes": 125740,
+   "lodDistance": 96,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "camera",
+    "prop"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": "camera ayrıca düyündür",
+   "preview": "previews/tb2_views.jpg"
+  },
+  {
+   "id": "aerostar",
+   "file": "models/aerostar.glb",
+   "part": 1,
+   "category": "Hava texnikası",
+   "description": "Aerostar kəşfiyyat PUA-sı, silahsız",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 8.72,
+    "height_y": 1.5,
+    "length_z": 4.53
+   },
+   "triangles": {
+    "near": 3288,
+    "far": 679
+   },
+   "bytes": 125412,
+   "lodDistance": 70,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "prop"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/aerostar_views.jpg"
+  },
+  {
+   "id": "tank_wreck",
+   "file": "models/tank_wreck.glb",
+   "part": 1,
+   "category": "Yanmış texnika",
+   "description": "Yanmış tank",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 6.29,
+    "height_y": 2.76,
+    "length_z": 8.49
+   },
+   "triangles": {
+    "near": 2945,
+    "far": 861
+   },
+   "bytes": 207708,
+   "lodDistance": 68,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/tank_wreck_views.jpg"
+  },
+  {
+   "id": "ifv_wreck",
+   "file": "models/ifv_wreck.glb",
+   "part": 1,
+   "category": "Yanmış texnika",
+   "description": "Yanmış BMP",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 4.39,
+    "height_y": 2.52,
+    "length_z": 8.56
+   },
+   "triangles": {
+    "near": 2750,
+    "far": 759
+   },
+   "bytes": 194696,
+   "lodDistance": 68,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/ifv_wreck_views.jpg"
+  },
+  {
+   "id": "kamaz_wreck",
+   "file": "models/kamaz_wreck.glb",
+   "part": 1,
+   "category": "Yanmış texnika",
+   "description": "Yanmış KamAZ",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 4.85,
+    "height_y": 3.02,
+    "length_z": 11.16
+   },
+   "triangles": {
+    "near": 2957,
+    "far": 621
+   },
+   "bytes": 202416,
+   "lodDistance": 89,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/kamaz_wreck_views.jpg"
+  },
+  {
+   "id": "ural_wreck",
+   "file": "models/ural_wreck.glb",
+   "part": 1,
+   "category": "Yanmış texnika",
+   "description": "Yanmış Ural",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 5.37,
+    "height_y": 2.84,
+    "length_z": 8.51
+   },
+   "triangles": {
+    "near": 2323,
+    "far": 522
+   },
+   "bytes": 187044,
+   "lodDistance": 68,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/ural_wreck_views.jpg"
+  },
+  {
+   "id": "soldier",
+   "file": "models/soldier.glb",
+   "part": 1,
+   "category": "Əsgər və əşyaları",
+   "description": "Əsgər (Azərbaycan forması)",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 1.78,
+    "height_y": 1.82,
+    "length_z": 0.37
+   },
+   "triangles": {
+    "near": 3966,
+    "far": 908
+   },
+   "bytes": 401368,
+   "lodDistance": 25,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [
+    {
+     "name": "idle",
+     "seconds": 3
+    },
+    {
+     "name": "walk",
+     "seconds": 1
+    },
+    {
+     "name": "run",
+     "seconds": 0.717
+    },
+    {
+     "name": "crouch",
+     "seconds": 2.4
+    },
+    {
+     "name": "prone",
+     "seconds": 2.4
+    },
+    {
+     "name": "aim",
+     "seconds": 2
+    },
+    {
+     "name": "fire",
+     "seconds": 0.4
+    },
+    {
+     "name": "reload",
+     "seconds": 2.4
+    },
+    {
+     "name": "throw",
+     "seconds": 1.9
+    },
+    {
+     "name": "die",
+     "seconds": 1.9
+    },
+    {
+     "name": "observe_binoculars",
+     "seconds": 5
+    },
+    {
+     "name": "radio_talk",
+     "seconds": 6
+    },
+    {
+     "name": "carry_crate",
+     "seconds": 1
+    }
+   ],
+   "note": "Modeldə silah yoxdur. En T-poza ölçüsüdür",
+   "preview": "previews/soldier_views.jpg"
+  },
+  {
+   "id": "soldier_am",
+   "file": "models/soldier_am.glb",
+   "part": 1,
+   "category": "Əsgər və əşyaları",
+   "description": "Əsgər (Ermənistan forması)",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 1.78,
+    "height_y": 1.82,
+    "length_z": 0.37
+   },
+   "triangles": {
+    "near": 3966,
+    "far": 908
+   },
+   "bytes": 374052,
+   "lodDistance": 25,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [
+    {
+     "name": "idle",
+     "seconds": 3
+    },
+    {
+     "name": "walk",
+     "seconds": 1
+    },
+    {
+     "name": "run",
+     "seconds": 0.717
+    },
+    {
+     "name": "crouch",
+     "seconds": 2.4
+    },
+    {
+     "name": "prone",
+     "seconds": 2.4
+    },
+    {
+     "name": "aim",
+     "seconds": 2
+    },
+    {
+     "name": "fire",
+     "seconds": 0.4
+    },
+    {
+     "name": "reload",
+     "seconds": 2.4
+    },
+    {
+     "name": "throw",
+     "seconds": 1.9
+    },
+    {
+     "name": "die",
+     "seconds": 1.9
+    },
+    {
+     "name": "observe_binoculars",
+     "seconds": 5
+    },
+    {
+     "name": "radio_talk",
+     "seconds": 6
+    },
+    {
+     "name": "carry_crate",
+     "seconds": 1
+    }
+   ],
+   "note": "Kliplər soldier ilə eynidir. En T-poza ölçüsüdür",
+   "preview": "previews/soldier_views.jpg"
+  },
+  {
+   "id": "soldier_crate_clips",
+   "file": "models/soldier_crate_clips.glb",
+   "part": 1,
+   "category": "Əsgər və əşyaları",
+   "description": "Yalnız animasiya: yeşiklə 3 əlavə klip",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": null,
+   "triangles": {
+    "near": 0,
+    "far": null
+   },
+   "bytes": 65728,
+   "lodDistance": null,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [
+    {
+     "name": "idle_crate",
+     "seconds": 3
+    },
+    {
+     "name": "put_down_crate",
+     "seconds": 2.7
+    },
+    {
+     "name": "pick_up_crate",
+     "seconds": 2.8
+    }
+   ],
+   "note": "Mesh yoxdur, soldier və soldier_am üçündür",
+   "preview": "previews/soldier_crate_clips_views.jpg"
+  },
+  {
+   "id": "crate_ammo",
+   "file": "models/crate_ammo.glb",
+   "part": 1,
+   "category": "Əsgər və əşyaları",
+   "description": "Bağlı taxta yeşik, içi boş",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 0.68,
+    "height_y": 0.26,
+    "length_z": 0.33
+   },
+   "triangles": {
+    "near": 328,
+    "far": 10
+   },
+   "bytes": 46544,
+   "lodDistance": 25,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Əldə daşımaq üçün attachToHand",
+   "preview": "previews/soldier_crate_clips_views.jpg"
+  },
+  {
+   "id": "binoculars",
+   "file": "models/binoculars.glb",
+   "part": 1,
+   "category": "Əsgər və əşyaları",
+   "description": "Durbin",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 0.16,
+    "height_y": 0.16,
+    "length_z": 0.07
+   },
+   "triangles": {
+    "near": 308,
+    "far": 76
+   },
+   "bytes": 17796,
+   "lodDistance": 25,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "hand_r sümüyünə sıfır yerdəyişmə ilə bağlanır",
+   "preview": "previews/observe_binoculars_views.jpg"
+  },
+  {
+   "id": "radio_handset",
+   "file": "models/radio_handset.glb",
+   "part": 1,
+   "category": "Əsgər və əşyaları",
+   "description": "Rabitə dəstəyi",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 0.08,
+    "height_y": 0.21,
+    "length_z": 0.28
+   },
+   "triangles": {
+    "near": 284,
+    "far": 52
+   },
+   "bytes": 17784,
+   "lodDistance": 25,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "hand_r sümüyünə sıfır yerdəyişmə ilə bağlanır",
+   "preview": "previews/radio_talk_views.jpg"
+  },
+  {
+   "id": "field_map",
+   "file": "models/field_map.glb",
+   "part": 1,
+   "category": "Əsgər və əşyaları",
+   "description": "Xəritə, adsız və uydurma",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 0.62,
+    "height_y": 0.03,
+    "length_z": 0.46
+   },
+   "triangles": {
+    "near": 118,
+    "far": 4
+   },
+   "bytes": 40288,
+   "lodDistance": 25,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "radio_talk üçün əsgərə nisbətən yeri: (−0.20, 0, −0.625)",
+   "preview": "previews/radio_talk_views.jpg"
+  },
+  {
+   "id": "rifleman_soldier",
+   "file": "models/old/rifleman_soldier.glb",
+   "part": 1,
+   "category": "Köhnə versiyalar (old)",
+   "description": "İlk əsgər modeli",
+   "scale": 10,
+   "front": "+Z",
+   "size_m": {
+    "width_x": 1.26,
+    "height_y": 1.79,
+    "length_z": 0.88
+   },
+   "triangles": {
+    "near": 63948,
+    "far": null
+   },
+   "bytes": 3397388,
+   "lodDistance": null,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [
+    {
+     "name": "Idle",
+     "seconds": 5
+    },
+    {
+     "name": "Walk",
+     "seconds": 1.133
+    },
+    {
+     "name": "Run",
+     "seconds": 0.733
+    },
+    {
+     "name": "Aim",
+     "seconds": 3
+    },
+    {
+     "name": "Fire",
+     "seconds": 1.2
+    },
+    {
+     "name": "Kneel_Aim",
+     "seconds": 3
+    },
+    {
+     "name": "Kneel_Fire",
+     "seconds": 1.2
+    },
+    {
+     "name": "Rope_Slide",
+     "seconds": 2
+    },
+    {
+     "name": "Rope_Land",
+     "seconds": 3.067
+    }
+   ],
+   "note": "far yoxdur, 13 material. Oyun üçün soldier-i işlət",
+   "preview": "previews/rifleman_preview.jpg"
+  },
+  {
+   "id": "mi24_gunship",
+   "file": "models/old/mi24_gunship.glb",
+   "part": 1,
+   "category": "Köhnə versiyalar (old)",
+   "description": "Mi-24 helikopteri, animasiyalı",
+   "scale": 100,
+   "front": "+Z",
+   "size_m": {
+    "width_x": 16.58,
+    "height_y": 5.95,
+    "length_z": 21.07
+   },
+   "triangles": {
+    "near": 26997,
+    "far": null
+   },
+   "bytes": 1823900,
+   "lodDistance": null,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [
+    {
+     "name": "Engine_Start",
+     "seconds": 5
+    },
+    {
+     "name": "Engine_Stop",
+     "seconds": 5
+    },
+    {
+     "name": "Idle_Ground",
+     "seconds": 2
+    },
+    {
+     "name": "Takeoff",
+     "seconds": 3
+    },
+    {
+     "name": "Hover",
+     "seconds": 4
+    },
+    {
+     "name": "Fly_Forward",
+     "seconds": 4
+    },
+    {
+     "name": "Attack",
+     "seconds": 4
+    },
+    {
+     "name": "Landing",
+     "seconds": 3
+    }
+   ],
+   "note": "far yoxdur, ağırdır. Yeni versiyası hazırlanmayıb",
+   "preview": "previews/helicopters_preview.jpg"
+  },
+  {
+   "id": "mi8_transport",
+   "file": "models/old/mi8_transport.glb",
+   "part": 1,
+   "category": "Köhnə versiyalar (old)",
+   "description": "İlk Mi-8, desant animasiyaları ilə",
+   "scale": 100,
+   "front": "+Z",
+   "size_m": {
+    "width_x": 20.37,
+    "height_y": 6.67,
+    "length_z": 24.77
+   },
+   "triangles": {
+    "near": 32221,
+    "far": null
+   },
+   "bytes": 2086568,
+   "lodDistance": null,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [
+    {
+     "name": "Engine_Start",
+     "seconds": 5
+    },
+    {
+     "name": "Engine_Stop",
+     "seconds": 5
+    },
+    {
+     "name": "Idle_Ground",
+     "seconds": 2
+    },
+    {
+     "name": "Takeoff",
+     "seconds": 3
+    },
+    {
+     "name": "Hover",
+     "seconds": 4
+    },
+    {
+     "name": "Fly_Forward",
+     "seconds": 4
+    },
+    {
+     "name": "Desant_Open",
+     "seconds": 3
+    },
+    {
+     "name": "Desant_Hover",
+     "seconds": 4
+    },
+    {
+     "name": "Desant_Close",
+     "seconds": 3
+    },
+    {
+     "name": "Landing",
+     "seconds": 3
+    }
+   ],
+   "note": "far yoxdur, ağırdır. Oyun üçün mi8-i işlət, bunu yalnız desant klipləri lazım olsa",
+   "preview": "previews/helicopters_preview.jpg"
+  },
+  {
+   "id": "trench_straight",
+   "file": "models/trench_straight.glb",
+   "part": 2,
+   "category": "İstehkamlar və maneələr",
+   "description": "Səngər, düz hissə",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 5.99,
+    "height_y": 1.74,
+    "length_z": 4
+   },
+   "triangles": {
+    "near": 1160,
+    "far": 116
+   },
+   "bytes": 153240,
+   "lodDistance": 48,
+   "moduleStep_m": 4,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Modul 4 m. Açıq ucları +Z və −Z",
+   "preview": "previews/trench_straight_views.jpg"
+  },
+  {
+   "id": "trench_corner",
+   "file": "models/trench_corner.glb",
+   "part": 2,
+   "category": "İstehkamlar və maneələr",
+   "description": "Səngər, döngə",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 4.96,
+    "height_y": 1.72,
+    "length_z": 5.0
+   },
+   "triangles": {
+    "near": 1199,
+    "far": 129
+   },
+   "bytes": 155148,
+   "lodDistance": 40,
+   "moduleStep_m": 4,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Modul 4 m. Açıq ucları +Z və +X",
+   "preview": "previews/trench_corner_views.jpg"
+  },
+  {
+   "id": "trench_t",
+   "file": "models/trench_t.glb",
+   "part": 2,
+   "category": "İstehkamlar və maneələr",
+   "description": "Səngər, T-qovşaq",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 5.06,
+    "height_y": 1.74,
+    "length_z": 4.05
+   },
+   "triangles": {
+    "near": 1198,
+    "far": 154
+   },
+   "bytes": 156196,
+   "lodDistance": 40,
+   "moduleStep_m": 4,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Modul 4 m. Açıq ucları +Z, −Z və +X",
+   "preview": "previews/trench_t_views.jpg"
+  },
+  {
+   "id": "dugout",
+   "file": "models/dugout.glb",
+   "part": 2,
+   "category": "İstehkamlar və maneələr",
+   "description": "Blindaj",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 9.1,
+    "height_y": 2.72,
+    "length_z": 8.95
+   },
+   "triangles": {
+    "near": 1997,
+    "far": 311
+   },
+   "bytes": 161360,
+   "lodDistance": 73,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Girişi −Z tərəfdədir",
+   "preview": "previews/dugout_views.jpg"
+  },
+  {
+   "id": "bunker_concrete",
+   "file": "models/bunker_concrete.glb",
+   "part": 2,
+   "category": "İstehkamlar və maneələr",
+   "description": "Beton dot",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 10.9,
+    "height_y": 2.76,
+    "length_z": 9.98
+   },
+   "triangles": {
+    "near": 1771,
+    "far": 260
+   },
+   "bytes": 273816,
+   "lodDistance": 87,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Ambrazuralar və qapı bağlıdır, içi yoxdur",
+   "preview": "previews/bunker_concrete_views.jpg"
+  },
+  {
+   "id": "caponier",
+   "file": "models/caponier.glb",
+   "part": 2,
+   "category": "İstehkamlar və maneələr",
+   "description": "Texnika sığınacağı",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 14.65,
+    "height_y": 4.54,
+    "length_z": 18.86
+   },
+   "triangles": {
+    "near": 2398,
+    "far": 166
+   },
+   "bytes": 255668,
+   "lodDistance": 151,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "net"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Döşəməsi 4.2 × 8.6 m, girişi −Z. net tor örtüyüdür, gizlədilə bilər",
+   "preview": "previews/caponier_views.jpg"
+  },
+  {
+   "id": "artillery_pit",
+   "file": "models/artillery_pit.glb",
+   "part": 2,
+   "category": "İstehkamlar və maneələr",
+   "description": "Boş artilleriya mövqeyi",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 10.82,
+    "height_y": 4.19,
+    "length_z": 8.45
+   },
+   "triangles": {
+    "near": 2492,
+    "far": 412
+   },
+   "bytes": 249980,
+   "lodDistance": 87,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "net"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Silah yoxdur. net tor örtüyüdür, gizlədilə bilər",
+   "preview": "previews/artillery_pit_views.jpg"
+  },
+  {
+   "id": "camo_net",
+   "file": "models/camo_net.glb",
+   "part": 2,
+   "category": "İstehkamlar və maneələr",
+   "description": "Texnika üstünə atılmış maskalanma toru",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 7.4,
+    "height_y": 2.72,
+    "length_z": 10.87
+   },
+   "triangles": {
+    "near": 990,
+    "far": 140
+   },
+   "bytes": 142912,
+   "lodDistance": 87,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/camo_net_views.jpg"
+  },
+  {
+   "id": "barbed_wire",
+   "file": "models/barbed_wire.glb",
+   "part": 2,
+   "category": "İstehkamlar və maneələr",
+   "description": "Tikanlı məftil",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 4,
+    "height_y": 1.45,
+    "length_z": 2.07
+   },
+   "triangles": {
+    "near": 531,
+    "far": 134
+   },
+   "bytes": 286264,
+   "lodDistance": 32,
+   "moduleStep_m": 4,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Modul, X oxu boyunca addım 4 m. Məftil topası −Z tərəfdədir",
+   "preview": "previews/barbed_wire_views.jpg"
+  },
+  {
+   "id": "dragon_teeth",
+   "file": "models/dragon_teeth.glb",
+   "part": 2,
+   "category": "İstehkamlar və maneələr",
+   "description": "Beton \"əjdaha dişləri\"",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 4.96,
+    "height_y": 1.05,
+    "length_z": 2.99
+   },
+   "triangles": {
+    "near": 620,
+    "far": 152
+   },
+   "bytes": 242620,
+   "lodDistance": 40,
+   "moduleStep_m": 4,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Modul, X oxu boyunca addım 4 m. 180° çevrilmiş modul da uyğun gəlir",
+   "preview": "previews/dragon_teeth_views.jpg"
+  },
+  {
+   "id": "minefield_sign",
+   "file": "models/minefield_sign.glb",
+   "part": 2,
+   "category": "İstehkamlar və maneələr",
+   "description": "Mina sahəsi xəbərdarlığı: lövhə və ip",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 4.0,
+    "height_y": 1.52,
+    "length_z": 0.66
+   },
+   "triangles": {
+    "near": 212,
+    "far": 46
+   },
+   "bytes": 52368,
+   "lodDistance": 32,
+   "moduleStep_m": 4,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Modul, X oxu boyunca addım 4 m. Lövhə −Z tərəfə baxır",
+   "preview": "previews/minefield_sign_views.jpg"
+  },
+  {
+   "id": "roadblock",
+   "file": "models/roadblock.glb",
+   "part": 2,
+   "category": "İstehkamlar və maneələr",
+   "description": "Yol postu, şlaqbaum ilə",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 10.44,
+    "height_y": 1.23,
+    "length_z": 4.6
+   },
+   "triangles": {
+    "near": 968,
+    "far": 204
+   },
+   "bytes": 157088,
+   "lodDistance": 84,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "boom"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": "boom.rotation.z > 0 açır",
+   "preview": "previews/roadblock_views.jpg"
+  },
+  {
+   "id": "hq_field",
+   "file": "models/hq_field.glb",
+   "part": 2,
+   "category": "Hərbi düşərgə",
+   "description": "Səhra qərargahı: çadır, antena, generator",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 15.22,
+    "height_y": 12.0,
+    "length_z": 12.5
+   },
+   "triangles": {
+    "near": 3954,
+    "far": 430
+   },
+   "bytes": 213312,
+   "lodDistance": 122,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/hq_field_views.jpg"
+  },
+  {
+   "id": "barracks",
+   "file": "models/barracks.glb",
+   "part": 2,
+   "category": "Hərbi düşərgə",
+   "description": "Konteyner kazarma",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 21.3,
+    "height_y": 3.96,
+    "length_z": 10.5
+   },
+   "triangles": {
+    "near": 2856,
+    "far": 200
+   },
+   "bytes": 223172,
+   "lodDistance": 170,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/barracks_views.jpg"
+  },
+  {
+   "id": "workshop",
+   "file": "models/workshop.glb",
+   "part": 2,
+   "category": "Hərbi düşərgə",
+   "description": "Təmir çadırı",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 11.2,
+    "height_y": 4.88,
+    "length_z": 18.1
+   },
+   "triangles": {
+    "near": 3260,
+    "far": 594
+   },
+   "bytes": 248904,
+   "lodDistance": 145,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/workshop_views.jpg"
+  },
+  {
+   "id": "village_stone_1",
+   "file": "models/village_stone_1.glb",
+   "part": 2,
+   "category": "Kənd",
+   "description": "Daş ev 1",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 12.62,
+    "height_y": 6.8,
+    "length_z": 10.47
+   },
+   "triangles": {
+    "near": 1657,
+    "far": 189
+   },
+   "bytes": 222628,
+   "lodDistance": 101,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/village_stone_1_views.jpg"
+  },
+  {
+   "id": "village_stone_1_ruined",
+   "file": "models/village_stone_1_ruined.glb",
+   "part": 2,
+   "category": "Kənd",
+   "description": "Daş ev 1, dağılmış",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 13.51,
+    "height_y": 4.78,
+    "length_z": 13.26
+   },
+   "triangles": {
+    "near": 2852,
+    "far": 781
+   },
+   "bytes": 247104,
+   "lodDistance": 108,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/village_stone_1_ruined_views.jpg"
+  },
+  {
+   "id": "village_stone_2",
+   "file": "models/village_stone_2.glb",
+   "part": 2,
+   "category": "Kənd",
+   "description": "Daş ev 2",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 13.31,
+    "height_y": 8.63,
+    "length_z": 10.06
+   },
+   "triangles": {
+    "near": 2688,
+    "far": 498
+   },
+   "bytes": 229660,
+   "lodDistance": 106,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/village_stone_2_views.jpg"
+  },
+  {
+   "id": "village_stone_2_ruined",
+   "file": "models/village_stone_2_ruined.glb",
+   "part": 2,
+   "category": "Kənd",
+   "description": "Daş ev 2, dağılmış",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 15.48,
+    "height_y": 6.65,
+    "length_z": 14.31
+   },
+   "triangles": {
+    "near": 3454,
+    "far": 1153
+   },
+   "bytes": 254548,
+   "lodDistance": 124,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/village_stone_2_ruined_views.jpg"
+  },
+  {
+   "id": "village_brick",
+   "file": "models/village_brick.glb",
+   "part": 2,
+   "category": "Kənd",
+   "description": "Kərpic ev",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 11.21,
+    "height_y": 7.85,
+    "length_z": 9.31
+   },
+   "triangles": {
+    "near": 1777,
+    "far": 394
+   },
+   "bytes": 217392,
+   "lodDistance": 90,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/village_brick_views.jpg"
+  },
+  {
+   "id": "village_brick_ruined",
+   "file": "models/village_brick_ruined.glb",
+   "part": 2,
+   "category": "Kənd",
+   "description": "Kərpic ev, dağılmış",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 13.18,
+    "height_y": 5.33,
+    "length_z": 12.16
+   },
+   "triangles": {
+    "near": 2786,
+    "far": 891
+   },
+   "bytes": 255956,
+   "lodDistance": 105,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/village_brick_ruined_views.jpg"
+  },
+  {
+   "id": "village_school",
+   "file": "models/village_school.glb",
+   "part": 2,
+   "category": "Kənd",
+   "description": "Kənd məktəbi",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 25.5,
+    "height_y": 6.06,
+    "length_z": 12.31
+   },
+   "triangles": {
+    "near": 2470,
+    "far": 284
+   },
+   "bytes": 221576,
+   "lodDistance": 204,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/village_school_views.jpg"
+  },
+  {
+   "id": "village_mosque",
+   "file": "models/village_mosque.glb",
+   "part": 2,
+   "category": "Kənd",
+   "description": "Kənd məscidi",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 11.81,
+    "height_y": 15.29,
+    "length_z": 12.64
+   },
+   "triangles": {
+    "near": 2252,
+    "far": 471
+   },
+   "bytes": 249368,
+   "lodDistance": 122,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/village_mosque_views.jpg"
+  },
+  {
+   "id": "barn_karabakh",
+   "file": "models/barn_karabakh.glb",
+   "part": 2,
+   "category": "Kənd",
+   "description": "Tövlə",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 10.02,
+    "height_y": 4.7,
+    "length_z": 10.9
+   },
+   "triangles": {
+    "near": 1852,
+    "far": 176
+   },
+   "bytes": 213940,
+   "lodDistance": 87,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/barn_karabakh_views.jpg"
+  },
+  {
+   "id": "stone_wall",
+   "file": "models/stone_wall.glb",
+   "part": 2,
+   "category": "Kənd",
+   "description": "Daş hasar",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 2.0,
+    "height_y": 1.63,
+    "length_z": 0.53
+   },
+   "triangles": {
+    "near": 476,
+    "far": 100
+   },
+   "bytes": 90540,
+   "lodDistance": 25,
+   "moduleStep_m": 2,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Modul, X oxu boyunca addım 2 m",
+   "preview": "previews/stone_wall_iron_gate_views.jpg"
+  },
+  {
+   "id": "iron_gate",
+   "file": "models/iron_gate.glb",
+   "part": 2,
+   "category": "Kənd",
+   "description": "Dəmir darvaza",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 4.16,
+    "height_y": 2.31,
+    "length_z": 0.64
+   },
+   "triangles": {
+    "near": 974,
+    "far": 248
+   },
+   "bytes": 68096,
+   "lodDistance": 33,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "leaf_l",
+    "leaf_r"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": "leaf_l və leaf_r öz menteşəsində rotation.y ilə açılır",
+   "preview": "previews/stone_wall_iron_gate_views.jpg"
+  },
+  {
+   "id": "tandir",
+   "file": "models/tandir.glb",
+   "part": 2,
+   "category": "Kənd",
+   "description": "Təndir, talvarı ilə",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.74,
+    "height_y": 2.46,
+    "length_z": 3.46
+   },
+   "triangles": {
+    "near": 752,
+    "far": 160
+   },
+   "bytes": 112532,
+   "lodDistance": 30,
+   "moduleStep_m": null,
+   "movableNodes": [
+    "shelter"
+   ],
+   "insideTurret": [],
+   "animations": [],
+   "note": "shelter talvardır, gizlədilə bilər",
+   "preview": "previews/tandir_views.jpg"
+  },
+  {
+   "id": "water_tank",
+   "file": "models/water_tank.glb",
+   "part": 2,
+   "category": "Kənd",
+   "description": "Su çəni",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.31,
+    "height_y": 2.34,
+    "length_z": 2.46
+   },
+   "triangles": {
+    "near": 714,
+    "far": 90
+   },
+   "bytes": 70376,
+   "lodDistance": 26,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/water_tank_views.jpg"
+  },
+  {
+   "id": "grape_trellis",
+   "file": "models/grape_trellis.glb",
+   "part": 2,
+   "category": "Kənd",
+   "description": "Üzüm talvarı",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 5.96,
+    "height_y": 3.19,
+    "length_z": 4.8
+   },
+   "triangles": {
+    "near": 976,
+    "far": 188
+   },
+   "bytes": 139436,
+   "lodDistance": 48,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/grape_trellis_views.jpg"
+  },
+  {
+   "id": "shusha_mosque",
+   "file": "models/shusha_mosque.glb",
+   "part": 2,
+   "category": "Şuşa və abidələr",
+   "description": "Yuxarı Gövhər Ağa məscidi",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 23.13,
+    "height_y": 25.67,
+    "length_z": 29.68
+   },
+   "triangles": {
+    "near": 5944,
+    "far": 946
+   },
+   "bytes": 684796,
+   "lodDistance": 237,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/shusha_mosque_views.jpg"
+  },
+  {
+   "id": "shusha_house",
+   "file": "models/shusha_house.glb",
+   "part": 2,
+   "category": "Şuşa və abidələr",
+   "description": "Şuşa evi",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 14.02,
+    "height_y": 9.27,
+    "length_z": 10.39
+   },
+   "triangles": {
+    "near": 2013,
+    "far": 352
+   },
+   "bytes": 439112,
+   "lodDistance": 112,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/shusha_house_views.jpg"
+  },
+  {
+   "id": "shusha_house_ruined",
+   "file": "models/shusha_house_ruined.glb",
+   "part": 2,
+   "category": "Şuşa və abidələr",
+   "description": "Şuşa evi, dağılmış",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 16.3,
+    "height_y": 7.6,
+    "length_z": 11.8
+   },
+   "triangles": {
+    "near": 3668,
+    "far": 842
+   },
+   "bytes": 537652,
+   "lodDistance": 130,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/shusha_house_ruined_views.jpg"
+  },
+  {
+   "id": "shusha_wall",
+   "file": "models/shusha_wall.glb",
+   "part": 2,
+   "category": "Şuşa və abidələr",
+   "description": "Qala divarı",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 10,
+    "height_y": 7.41,
+    "length_z": 3.48
+   },
+   "triangles": {
+    "near": 956,
+    "far": 96
+   },
+   "bytes": 509216,
+   "lodDistance": 80,
+   "moduleStep_m": 10,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Modul, X oxu boyunca addım 10 m. Xarici tərəfi −Z",
+   "preview": "previews/shusha_wall_views.jpg"
+  },
+  {
+   "id": "shusha_tower",
+   "file": "models/shusha_tower.glb",
+   "part": 2,
+   "category": "Şuşa və abidələr",
+   "description": "Qala bürcü",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 10,
+    "height_y": 11.22,
+    "length_z": 9.35
+   },
+   "triangles": {
+    "near": 2180,
+    "far": 252
+   },
+   "bytes": 730732,
+   "lodDistance": 90,
+   "moduleStep_m": 10,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Modul, X oxu boyunca addım 10 m, divarla birləşir. Xarici tərəfi −Z",
+   "preview": "previews/shusha_tower_views.jpg"
+  },
+  {
+   "id": "shusha_gate",
+   "file": "models/shusha_gate.glb",
+   "part": 2,
+   "category": "Şuşa və abidələr",
+   "description": "Qala qapısı",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 10,
+    "height_y": 7.61,
+    "length_z": 8.27
+   },
+   "triangles": {
+    "near": 1445,
+    "far": 190
+   },
+   "bytes": 707320,
+   "lodDistance": 80,
+   "moduleStep_m": 10,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Modul, X oxu boyunca addım 10 m, divarla birləşir. Xarici tərəfi −Z",
+   "preview": "previews/shusha_gate_views.jpg"
+  },
+  {
+   "id": "khudafarin_bridge",
+   "file": "models/khudafarin_bridge.glb",
+   "part": 2,
+   "category": "Şuşa və abidələr",
+   "description": "Xudafərin körpüsü, 11 tağlı",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 130,
+    "height_y": 13.06,
+    "length_z": 18.36
+   },
+   "triangles": {
+    "near": 5372,
+    "far": 1263
+   },
+   "bytes": 561360,
+   "lodDistance": 400,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "X oxu boyunca uzanır, y = 0 su səviyyəsidir",
+   "preview": "previews/khudafarin_bridge_views.jpg"
+  },
+  {
+   "id": "tree_oak",
+   "file": "models/tree_oak.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Palıd",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 14.04,
+    "height_y": 13.44,
+    "length_z": 11.96
+   },
+   "triangles": {
+    "near": 796,
+    "far": 198
+   },
+   "bytes": 454556,
+   "lodDistance": 112,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/tree_oak_views.jpg"
+  },
+  {
+   "id": "tree_oak_autumn",
+   "file": "models/tree_oak_autumn.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Palıd, payız",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 14.04,
+    "height_y": 13.44,
+    "length_z": 11.96
+   },
+   "triangles": {
+    "near": 796,
+    "far": 198
+   },
+   "bytes": 443120,
+   "lodDistance": 112,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/tree_oak_views.jpg"
+  },
+  {
+   "id": "tree_hornbeam",
+   "file": "models/tree_hornbeam.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Vələs",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 9.76,
+    "height_y": 12.21,
+    "length_z": 10.43
+   },
+   "triangles": {
+    "near": 800,
+    "far": 202
+   },
+   "bytes": 379236,
+   "lodDistance": 98,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/tree_hornbeam_views.jpg"
+  },
+  {
+   "id": "tree_hornbeam_autumn",
+   "file": "models/tree_hornbeam_autumn.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Vələs, payız",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 9.76,
+    "height_y": 12.21,
+    "length_z": 10.43
+   },
+   "triangles": {
+    "near": 800,
+    "far": 202
+   },
+   "bytes": 427004,
+   "lodDistance": 98,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/tree_hornbeam_views.jpg"
+  },
+  {
+   "id": "tree_walnut",
+   "file": "models/tree_walnut.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Qoz",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 12.52,
+    "height_y": 13.14,
+    "length_z": 11.01
+   },
+   "triangles": {
+    "near": 800,
+    "far": 202
+   },
+   "bytes": 491292,
+   "lodDistance": 105,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/tree_walnut_views.jpg"
+  },
+  {
+   "id": "tree_walnut_autumn",
+   "file": "models/tree_walnut_autumn.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Qoz, payız",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 12.52,
+    "height_y": 13.14,
+    "length_z": 11.01
+   },
+   "triangles": {
+    "near": 800,
+    "far": 202
+   },
+   "bytes": 522892,
+   "lodDistance": 105,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/tree_walnut_views.jpg"
+  },
+  {
+   "id": "tree_plane",
+   "file": "models/tree_plane.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Çinar",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 12.53,
+    "height_y": 16.85,
+    "length_z": 12.41
+   },
+   "triangles": {
+    "near": 800,
+    "far": 202
+   },
+   "bytes": 449976,
+   "lodDistance": 135,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/tree_plane_views.jpg"
+  },
+  {
+   "id": "tree_plane_autumn",
+   "file": "models/tree_plane_autumn.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Çinar, payız",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 12.53,
+    "height_y": 16.85,
+    "length_z": 12.41
+   },
+   "triangles": {
+    "near": 800,
+    "far": 202
+   },
+   "bytes": 488972,
+   "lodDistance": 135,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/tree_plane_views.jpg"
+  },
+  {
+   "id": "tree_pine",
+   "file": "models/tree_pine.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Şam",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 12.1,
+    "height_y": 15.31,
+    "length_z": 12.09
+   },
+   "triangles": {
+    "near": 768,
+    "far": 192
+   },
+   "bytes": 503880,
+   "lodDistance": 122,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/tree_pine_views.jpg"
+  },
+  {
+   "id": "tree_pine_autumn",
+   "file": "models/tree_pine_autumn.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Şam, payız",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 12.1,
+    "height_y": 15.31,
+    "length_z": 12.09
+   },
+   "triangles": {
+    "near": 768,
+    "far": 192
+   },
+   "bytes": 509228,
+   "lodDistance": 122,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/tree_pine_views.jpg"
+  },
+  {
+   "id": "mulberry_tree",
+   "file": "models/mulberry_tree.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Tut ağacı",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 8.38,
+    "height_y": 8.19,
+    "length_z": 8.52
+   },
+   "triangles": {
+    "near": 938,
+    "far": 156
+   },
+   "bytes": 149756,
+   "lodDistance": 68,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/mulberry_tree_views.jpg"
+  },
+  {
+   "id": "pomegranate_tree",
+   "file": "models/pomegranate_tree.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Nar ağacı",
+   "scale": 100,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 4.04,
+    "height_y": 3.91,
+    "length_z": 3.92
+   },
+   "triangles": {
+    "near": 994,
+    "far": 118
+   },
+   "bytes": 180884,
+   "lodDistance": 32,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/pomegranate_tree_views.jpg"
+  },
+  {
+   "id": "bush_1",
+   "file": "models/bush_1.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "İtburnu kolu",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.22,
+    "height_y": 2.11,
+    "length_z": 2.98
+   },
+   "triangles": {
+    "near": 544,
+    "far": 116
+   },
+   "bytes": 187000,
+   "lodDistance": 26,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/bush_1_views.jpg"
+  },
+  {
+   "id": "bush_2",
+   "file": "models/bush_2.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Yemişan kolu",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.77,
+    "height_y": 4.12,
+    "length_z": 3.52
+   },
+   "triangles": {
+    "near": 572,
+    "far": 118
+   },
+   "bytes": 186616,
+   "lodDistance": 33,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/bush_2_views.jpg"
+  },
+  {
+   "id": "bush_3",
+   "file": "models/bush_3.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Ardıc kolu",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.08,
+    "height_y": 2.42,
+    "length_z": 2.63
+   },
+   "triangles": {
+    "near": 592,
+    "far": 116
+   },
+   "bytes": 152632,
+   "lodDistance": 25,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": null,
+   "preview": "previews/bush_3_views.jpg"
+  },
+  {
+   "id": "rock_1",
+   "file": "models/rock_1.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Qaya 1",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 0.81,
+    "height_y": 0.38,
+    "length_z": 0.7
+   },
+   "triangles": {
+    "near": 140,
+    "far": 36
+   },
+   "bytes": 92016,
+   "lodDistance": 25,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Alt hissəsi yerin altındadır, y = 0 torpaq səviyyəsidir",
+   "preview": "previews/rocks_views.jpg"
+  },
+  {
+   "id": "rock_2",
+   "file": "models/rock_2.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Qaya 2",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 1.75,
+    "height_y": 0.92,
+    "length_z": 1.63
+   },
+   "triangles": {
+    "near": 260,
+    "far": 64
+   },
+   "bytes": 260384,
+   "lodDistance": 25,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Alt hissəsi yerin altındadır, y = 0 torpaq səviyyəsidir",
+   "preview": "previews/rocks_views.jpg"
+  },
+  {
+   "id": "rock_3",
+   "file": "models/rock_3.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Qaya 3",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 3.68,
+    "height_y": 1.98,
+    "length_z": 2.79
+   },
+   "triangles": {
+    "near": 420,
+    "far": 104
+   },
+   "bytes": 311020,
+   "lodDistance": 29,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Alt hissəsi yerin altındadır, y = 0 torpaq səviyyəsidir",
+   "preview": "previews/rocks_views.jpg"
+  },
+  {
+   "id": "rock_4",
+   "file": "models/rock_4.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Qaya 4",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 8.67,
+    "height_y": 4.61,
+    "length_z": 5.91
+   },
+   "triangles": {
+    "near": 597,
+    "far": 147
+   },
+   "bytes": 361156,
+   "lodDistance": 69,
+   "moduleStep_m": null,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Alt hissəsi yerin altındadır, y = 0 torpaq səviyyəsidir",
+   "preview": "previews/rocks_views.jpg"
+  },
+  {
+   "id": "rock_cliff",
+   "file": "models/rock_cliff.glb",
+   "part": 2,
+   "category": "Təbiət",
+   "description": "Uçurum bölməsi",
+   "scale": 1,
+   "front": "-Z",
+   "size_m": {
+    "width_x": 18,
+    "height_y": 10.72,
+    "length_z": 7.03
+   },
+   "triangles": {
+    "near": 600,
+    "far": 149
+   },
+   "bytes": 261732,
+   "lodDistance": 144,
+   "moduleStep_m": 18,
+   "movableNodes": [],
+   "insideTurret": [],
+   "animations": [],
+   "note": "Modul, X oxu boyunca addım 18 m. Arxası və yanları açıqdır, yamaca söykə",
+   "preview": "previews/rock_cliff_views.jpg"
+  }
+ ]
+}
