@@ -20,9 +20,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Qarabağ: Müasir Cəbhə</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314170f'/%3E%3Cpath d='M16 5l11 11-11 11L5 16z' fill='none' stroke='%23d9a82b' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23d9a82b'/%3E%3C/svg%3E" />
   <meta name="claude:search" content="Brauzerdə oynanan 3D real vaxt strategiya oyunu (RTS). Oyunçu bir tərəfi seçir, baza qurur, resurs toplayır, piyada, tank, artilleriya, PUA və hava hücumundan müdafiə bölmələri istehsal edir və AI rəqibin qərargahını məhv etməyə çalışır. Dağlı, çaylı, meşəli və yollu xəritə, döyüş dumanı və mini xəritə var. Real time strategy, RTS, strategiya oyunu." />
-  <script type="module" crossorigin src="./assets/index-DKvWeEp_.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BeCEKfy7.css">
+  <script type="module" crossorigin src="./assets/index-CCsmuQtz.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BoudA_nx.css">
 </head>
 <body class="q-root">
   <!-- 11. Yükləmə ekranı (MAIN_MENU_DESIGN.md §11) -->
@@ -50,6 +51,7 @@
       <div class="q-main">
         <div class="q-main__left">
           <div class="q-logo"><div class="q-label" data-t="mm.kicker"></div><h1 class="l1" data-t="mm.l1"></h1><div class="l2" data-t="mm.l2"></div><div class="rule"></div></div>
+          <p id="need-pc" class="q-body hidden" role="status" data-t="menu.need_pc"></p>
           <nav class="q-main__nav" id="main-nav">
             <button id="btn-continue" class="q-menu-btn is-primary hidden" data-key="enter"><span class="t" data-t="menu.continue"></span><span class="s" id="continue-info"></span><span class="k">↵</span></button>
             <button id="btn-campaign" class="q-menu-btn" data-go="campaign" data-key="k"><span class="t" data-t="mm.campaign"></span><span class="s" data-t="mm.campaign_s"></span><span class="k">K</span></button>
@@ -287,6 +289,7 @@
         <div class="q-pause__nav">
           <button id="btn-resume" class="q-btn q-btn--primary"><span data-ico="play"></span><span data-t="ui.resume"></span><span class="q-kbd" style="margin-left:auto">Esc</span></button>
           <button id="btn-p-objectives" class="q-btn"><span data-ico="objectives"></span><span data-t="pause.objectives"></span></button>
+          <button id="btn-p-cp" class="q-btn hidden"><span data-ico="target"></span><span data-t="pause.checkpoint"></span></button>
           <button id="btn-p-tips" class="q-btn hidden"><span data-ico="help"></span><span data-t="pause.tips"></span></button>
           <button id="btn-p-settings" class="q-btn"><span data-ico="settings"></span><span data-t="pause.settings"></span></button>
           <button id="btn-p-help" class="q-btn"><span data-ico="help"></span><span data-t="pause.help"></span><span class="q-kbd" style="margin-left:auto">F1</span></button>
@@ -295,6 +298,7 @@
         <div class="q-pause__slots"><div class="q-label" data-t="pause.slots"></div><div id="slots"></div><p class="dim small" style="margin:0;font-size:var(--fs-2xs)" data-t="slot.keys"></p></div>
       </div>
     </div>
+    <div id="gfxlost" class="overlay hidden" role="alert"><div class="panel"><p class="q-body" style="margin:0;max-width:30rem" data-t="gfx.lost"></p><button id="btn-gfx-exit" class="q-btn" style="margin-top:0.75rem"><span data-ico="exit"></span><span data-t="end.menu"></span></button></div></div>
     <div id="help" class="overlay hidden">
       <div class="panel help">
         <h2 data-t="help.title"></h2>
