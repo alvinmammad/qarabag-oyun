@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Qarabağ: Müasir Cəbhə</title>
   <meta name="claude:search" content="Brauzerdə oynanan 3D real vaxt strategiya oyunu (RTS). Oyunçu bir tərəfi seçir, baza qurur, resurs toplayır, piyada, tank, artilleriya, PUA və hava hücumundan müdafiə bölmələri istehsal edir və AI rəqibin qərargahını məhv etməyə çalışır. Dağlı, çaylı, meşəli və yollu xəritə, döyüş dumanı və mini xəritə var. Real time strategy, RTS, strategiya oyunu." />
-  <script type="module" crossorigin src="./assets/index-uR7gS5oE.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DA19NElT.css">
+  <script type="module" crossorigin src="./assets/index-mJTw9qcj.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BeCEKfy7.css">
 </head>
 <body class="q-root">
   <!-- 11. Yükləmə ekranı (MAIN_MENU_DESIGN.md §11) -->
@@ -235,7 +235,6 @@
     <div id="tacpause" class="hidden"><span data-t="tac.banner"></span><small data-t="tac.hint"></small></div>
     <div id="quickbar" class="hidden"></div>
     <div id="messages"></div>
-    <div id="radio" class="fade"></div>
     <div id="tutorial" class="hidden">
       <div class="tut-head"><span id="tut-progress"></span><span id="tut-good" class="hidden" data-t="tut.good"></span><select id="tut-ch"></select></div>
       <h3 id="tut-title"></h3>
@@ -250,13 +249,16 @@
         <button id="tut-close" class="ghost" data-t="tut.close"></button>
       </div>
     </div>
-    <div id="hintbox" class="hidden">
-      <div class="hint-head"><b data-t="hint.title"></b><button id="hint-x" title="×">×</button></div>
-      <p id="hint-text"></p>
-      <button id="hint-off" class="link" data-t="hint.off"></button>
+    <div id="notes">
+      <div id="hintbox" class="hidden">
+        <div class="hint-head"><b data-t="hint.title"></b><button id="hint-x" title="×">×</button></div>
+        <p id="hint-text"></p>
+        <button id="hint-off" class="link" data-t="hint.off"></button>
+      </div>
+      <div id="radio" class="fade"></div>
+      <div id="army" class="hidden"></div>
     </div>
     <div id="zoombox"><button id="btn-zoomin" data-title="ui.zoom_in">+</button><button id="btn-zoomout" data-title="ui.zoom_out">−</button></div>
-    <div id="army" class="hidden"></div>
     <div id="bottom">
       <div id="minimap-wrap"><canvas id="minimap"></canvas><div id="minimap-bar"><span class="q-label" id="minimap-name"></span><button id="btn-mini-symbols" data-ico="layers" data-title="mini.layers"></button><button id="btn-mini-alert" data-ico="target" data-title="mini.alert"></button><button id="btn-mini-objective" data-ico="objectives" data-title="mini.objective"></button></div></div>
       <div id="selection"></div>
@@ -300,7 +302,7 @@
         <div class="q-end__band" id="end-band"><div class="q-label" id="end-kicker"></div><h1 id="end-title"></h1><p id="end-text"></p></div>
         <div id="end-score" class="hidden"></div>
         <div id="end-stats"></div>
-        <div class="q-end__act"><button id="btn-end-menu" class="q-btn q-btn--ghost"><span data-ico="exit"></span><span data-t="end.menu"></span></button><button id="btn-cp" class="q-btn q-btn--primary q-btn--lg hidden" data-t="end.checkpoint"></button><button id="btn-again" class="q-btn q-btn--primary q-btn--lg" data-t="end.again"></button></div>
+        <div class="q-end__act"><button id="btn-end-menu" class="q-btn q-btn--ghost"><span data-ico="exit"></span><span data-t="end.menu"></span></button><button id="btn-cp" class="q-btn q-btn--primary q-btn--lg hidden" data-t="end.checkpoint"></button><button id="btn-again" class="q-btn q-btn--primary q-btn--lg" data-t="end.again"></button><button id="btn-next" class="q-btn q-btn--primary q-btn--lg hidden" data-t="end.next"></button></div>
       </div>
     </div>
   </div>
