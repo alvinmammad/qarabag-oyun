@@ -21,17 +21,6 @@ Təbiət fonu (nature.ogg, nature.mp3, v0.90.0-dan): real sahə yazıları, Blan
   - quşlar: kvgarlic, https://freesound.org/people/kvgarlic/sounds/156826/, redaktə Porrumentzio, CC0
   - cırcıramalar: Lisa Redfern, https://soundbible.com/2083-Crickets-Chirping-At-Night.html, ictimai mülkiyyət
 
-Telsiz danışıqları (radio.ogg, radio.mp3) azərbaycanca mətndən oflayn sintez olunub: tools/make-radio.py.
-Mətnlər data/radio.json-dadır. Sonra radio effekti (zolaq filtri, təhrif, xışıltı) oyunun öz skripti ilə əlavə olunub.
-  - Nitq modeli: OmniVoice-az, https://huggingface.co/LocalDoc/omnivoice-azerbaijani (LocalDoc),
-    k2-fsa/OmniVoice əsasında, lisenziya CC BY-NC 4.0 (qeyri-kommersiya).
-  - Səslər bu kliplərdən klonlanıb: OmniVoice-az Space-in nümunələri assets/ref1.wav, ref2.wav, ref3.wav
-    (https://huggingface.co/spaces/hugging-apps/omnivoice-azerbaijani), mənbə: LocalDoc/azerbaijani_asr
-    datası, https://huggingface.co/datasets/LocalDoc/azerbaijani_asr, lisenziya CC BY 4.0
-    (https://creativecommons.org/licenses/by/4.0/). Dəyişiklik: a və b səsləri üçün ref3 və ref2 sürətləndirilib (×1.25)
-    və tonu qaldırılıb (+2.5 yarımton); c (qərargah) ref1-dən olduğu kimi. Kliplərin özü oyuna daxil edilmir,
-    yalnız səs tembri götürülüb.
-
 Silah atəşi (weapons.ogg, weapons.mp3, v0.15.0-dan): real qeydlərdən oyunun öz skripti ilə
 hazırlanıb (kəsilib, seriyalara bölünüb, səviyyəsi və tembri dəyişdirilib, uzaq variantlar və əks-səda
 əlavə olunub): tools/make-weapons.py. Mənbələr Pixabay saytındandır, Pixabay Content License
